@@ -8,7 +8,13 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀𝓋ı𝓁ı𝒸a𝓁ɛ�
 ${{\color{#C04C21}\tiny{\textsf{do not call me ipineapple /srs}}}}$ <br>
 ${{\color{#C04C21}\Huge{\textsf{゛ ⸝⸝⠀⠀⠀⠀⠀gg.⠀⠀⋮⠀⠀𝒸aleb²⁴⁴⠀⠀⠀⠀⌣⌣⠀⠀⠀⿻ }}}}$ <br>
 
-${{\color{#C04C21}\normalsize{\textsf{scott⠀⠀leo⠀⠀caden⠀⠀caleb}}}}$ <br>
+<div align="center">
+<table> 
+<tr>
+<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀෭෭⠀scott⠀⠀leo⠀⠀caden⠀⠀caleb⠀⠀▬▭⠀}}}}$</td>
+</tr>
+</table>
+</div>
 
 <br><br>
 
