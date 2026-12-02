@@ -8,12 +8,14 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀𝓋ı𝓁ı𝒸a𝓁ɛ�
 ${{\color{#C04C21}\tiny{\textsf{do not call me ipineapple /srs}}}}$ <br>
 ${{\color{#C04C21}\Huge{\textsf{゛ ⸝⸝⠀⠀⠀⠀⠀gg.⠀⠀⋮⠀⠀𝒸aleb²⁴⁴⠀⠀⠀⠀⌣⌣⠀⠀⠀⿻ }}}}$ <br>
 
+${{\color{#C04C21}\normalsize{\textsf{scott⠀⠀leo⠀⠀caden⠀⠀caleb}}}}$ <br>
+
 <br><br>
 
 <div align="center"> <details>
 <summary>${{\color{#C04C21}\huge{\textsf{𓏏𓏏⠀⠀⠀⠀◠⠀⠀⠀⠀𝒻ყ𝒾⠀⠀ `⠀⠀⠀⠀✚}}}}$</summary> 
 <br>
- 
+
 > i do not fictionkin caleb244 at all but its fine to call me caleb i guess?? <br>
 
 > cadenlyscott everywhere i think. <br>
