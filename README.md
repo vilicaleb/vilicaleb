@@ -242,13 +242,15 @@ ${{\color{#C04C21}\tiny{\textsf{dni caleb244 dick riders, e kittens or whtevr}}}
 
 ${{\color{#C04C21}\tiny{\textsf{do not treat me like im your f/o, im taken and it makes me uncomfortable.}}}}$ <br>
 
+${{\color{#C04C21}\tiny{\textsf{do not call me sexy or hot, its really weird to hear from a random person or new friend. its fine to use to use those on me if you are close but if i say stop, then stop bud.}}}}$ <br>
+
 ${{\color{#C04C21}\tiny{\textsf{do not force your religion up my throat, sharing info about it is fine.}}}}$ <br>
 
 ${{\color{#C04C21}\tiny{\textsf{do not make sexual jokes unless youre a friend and know when to stop.}}}}$ <br>
 
 ${{\color{#C04C21}\tiny{\textsf{do not flirt with me at ALL unless youre my partner.}}}}$ <br>
 
-${{\color{#C04C21}\tiny{\textsf{do not call me “dear” please it triggers me.}}}}$ <br>
+${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <br>
 
 <br>
 </details>
