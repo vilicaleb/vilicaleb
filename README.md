@@ -94,21 +94,21 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <p align="left">
 <br>
 
-> english speaker.
+> <sub> english speaker. <sub>
 
-> if you use typing quirks, im completely fine with it. though i may not understand certain words or expressions, so i sometimes ask you to translate or explain what you mean.
+> <sub> if you use typing quirks, im completely fine with it. though i may not understand certain words or expressions, so i sometimes ask you to translate or explain what you mean. <sub>
 
-> i am not a tsundere, yandere, or dere whatever, i have no clue what makes YOU think how i act like one. PLEASE stop assigning me random character tropes??😭
+> <sub> i am not a tsundere, yandere, or dere whatever, i have no clue what makes YOU think how i act like one. PLEASE stop assigning me random character tropes??😭 <sub>
 
-> i somtimes like cuddling or being affectionate. however, please let me know if you are uncomfortable with me sitting too near or being too affectionate. 
+> <sub> i somtimes like cuddling or being affectionate. however, please let me know if you are uncomfortable with me sitting too near or being too affectionate. <sub>
 
-> i CAN be really kind or mean depending on my first impression of you. i tend to be more welcoming towards people i immediately get along with, though i might come across as distant, blunt or somewhat unfriendly towards people i have not warmed up to yet. first impressions matter to me more than you might think.
+> <sub> i CAN be really kind or mean depending on my first impression of you. i tend to be more welcoming towards people i immediately get along with, though i might come across as distant, blunt or somewhat unfriendly towards people i have not warmed up to yet. first impressions matter to me more than you might think. <sub>
 
-> i do not always make sexual jokes, it is not really my thing most of the time haha. i would rather joke around about other things than that.
+> <sub> i do not always make sexual jokes, it is not really my thing most of the time haha. i would rather joke around about other things than that. <sub>
 
-> i do not really show excitement in text, do not mistake my lack of enthusiasm for disinterest. i enjoy talking to you even if my replies seem dry, short or uninterested. i have a hard time expressing excitement through texts sorry.
+> <sub> i do not really show excitement in text, do not mistake my lack of enthusiasm for disinterest. i enjoy talking to you even if my replies seem dry, short or uninterested. i have a hard time expressing excitement through texts sorry. <sub>
 
-> i do bite. (kidding)
+> <sub> i do bite. (kidding) <sub>
 
 <br>
 </details>
