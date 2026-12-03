@@ -21,6 +21,16 @@ ${{\color{#C04C21}\tiny{\textsf{extremely loves mm12.}}}}$ <br>
 
 <br>
 
+<div align="center">
+<table> 
+<tr>
+<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀gay⠀⠀asexual⠀⠀transgender⠀⠀tlt⠀⠀}}}}$</td>
+</tr>
+</table>
+</div>
+
+<br>
+
 <p align="center">
 ${{\color{#C04C21}\Huge{\textsf{⠀⠀⠀⠀gg.⠀⠀⋮⠀⠀𝒸aleb²⁴⁴⠀⠀⠀⠀⌣⌣⠀⠀⠀⿻ }}}}$ <br>
 
@@ -180,10 +190,7 @@ ${{\color{#C04C21}\normalsize{\textsf{in a relationship with 3}}}}$ <br>
 <br>
 
 <p align="center">
-${{\color{#C04C21}\normalsize{\textsf{afab⠀⠀transgender⠀⠀gay⠀⠀asexual⠀⠀tlt.}}}}$ <br>
 ${{\color{#C04C21}\normalsize{\textsf{strictly male terms⠀⠀⠀⠀gender neutral is fine.}}}}$ <br>
-${{\color{#C04C21}\normalsize{\textsf{scott⠀⠀leo⠀⠀caden⠀⠀caleb⠀⠀isaac}}}}$ <br>
-${{\color{#C04C21}\tiny{\textsf{i dont use isaac anymore but its fine i guess.}}}}$ <br>
 
 ${{\color{#C04C21}\tiny{\textsf{i like every ship in mm12.}}}}$ <br>
 ${{\color{#C04C21}\tiny{\textsf{if you dont like one, lmk i will be careful from mentioning one.}}}}$ <br>
