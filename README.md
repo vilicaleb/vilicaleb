@@ -10,7 +10,7 @@
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/42fdf66c-9bdb-46f5-81e1-3fa521ef78bb" />
 
 <p align="center">
-${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀v͟ꚤlʝ𝚌⍺ᩘℓ⵿b⠀⠀𓎢𓎠𓎡⠀⠀}}}}$ <br>
+${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀v͟ꚤlʝ𝚌⍺ᩘlᥱb⠀⠀𓎢𓎠𓎡⠀⠀}}}}$ <br>
  
 <br>
 
