@@ -100,23 +100,21 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <p align="left">
 <br>
 
-english speaker.
+> english speaker.
 
-if you use typing quirks, im completely fine with it. though i may not understand certain words or expressions, so do not be surprised if i ask you to translate or explain what you mean. im not against it.
+> if you use typing quirks, im completely fine with it. though i may not understand certain words or expressions, so i sometimes ask you to translate or explain what you mean.
 
-i am not a tsundere or whatever, i have no clue how i supposedly act like one. WHAT makes you think i am. maybe because i can uhhh be lying or a little difficult sometimes, but that does not make me one. please stop assigning me random character tropes??
+> i am not a tsundere or whatever, i have no clue how i supposedly act like one. WHAT makes you think i am? maybe because i can uhhh be lying or a little difficult sometimes, but that does not make me one. stop assigning me random character tropes??😭
 
-i really like cuddling and physical affection, so do not be surprised if i enjoy sitting close to you or being affectionate. however, please let me know if you are uncomfortable with me sitting too near or being physically affectionate. i would rather you tell me than have you feel uncomfortable.
+> i somtimes like cuddling or being affectionate. however, please let me know if you are uncomfortable with me sitting too near or being too affectionate. 
 
-i CAN be really kind or mean depending on my first impression of you. i tend to be more welcoming towards people i immediately get along with, though i might come across as distant, blunt or somewhat unfriendly towards people i have not warmed up to yet. first impressions matter to me more than you might think.
+> i CAN be really kind or mean depending on my first impression of you. i tend to be more welcoming towards people i immediately get along with, though i might come across as distant, blunt or somewhat unfriendly towards people i have not warmed up to yet. first impressions matter to me more than you might think.
 
-i do not always make sexual jokes, it is not really my thing most of the time haha. i would rather joke around about other things than that.
+> i do not always make sexual jokes, it is not really my thing most of the time haha. i would rather joke around about other things than that.
 
-i do not really show excitement in text, so please do not mistake my lack of enthusiasm for disinterest. i enjoy talking to you even if my replies seem dry, short or uninterested. i just have a hard time expressing excitement through messages.
+> i do not really show excitement in text, do not mistake my lack of enthusiasm for disinterest. i enjoy talking to you even if my replies seem dry, short or uninterested. i have a hard time expressing excitement through texts sorry.
 
-i do bite. (kidding)
-
-${{\color{#C04C21}\tiny{\textsf{i}}}}$ ${{\color{#C04C21}\tiny{\textsf{do}}}}$ ${{\color{#C04C21}\tiny{\textsf{bite.}}}}$ ${{\color{#C04C21}\tiny{\textsf{(kidding)}}}}$
+> i do bite. (kidding)
 
 <hr>
 
