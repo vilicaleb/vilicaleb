@@ -100,8 +100,6 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <p align="left">
 <br>
 
-OH, you mean each individual word separately. like this:
-
 ${{\color{#C04C21}\tiny{\textsf{english}}}}$ ${{\color{#C04C21}\tiny{\textsf{speaker.}}}}$
 
 ${{\color{#C04C21}\tiny{\textsf{if}}}}$ ${{\color{#C04C21}\tiny{\textsf{you}}}}$ ${{\color{#C04C21}\tiny{\textsf{use}}}}$ ${{\color{#C04C21}\tiny{\textsf{typing}}}}$ ${{\color{#C04C21}\tiny{\textsf{quirks,}}}}$ ${{\color{#C04C21}\tiny{\textsf{im}}}}$ ${{\color{#C04C21}\tiny{\textsf{completely}}}}$ ${{\color{#C04C21}\tiny{\textsf{fine}}}}$ ${{\color{#C04C21}\tiny{\textsf{with}}}}$ ${{\color{#C04C21}\tiny{\textsf{it.}}}}$ ${{\color{#C04C21}\tiny{\textsf{though}}}}$ ${{\color{#C04C21}\tiny{\textsf{i}}}}$ ${{\color{#C04C21}\tiny{\textsf{may}}}}$ ${{\color{#C04C21}\tiny{\textsf{not}}}}$ ${{\color{#C04C21}\tiny{\textsf{understand}}}}$ ${{\color{#C04C21}\tiny{\textsf{certain}}}}$ ${{\color{#C04C21}\tiny{\textsf{words}}}}$ ${{\color{#C04C21}\tiny{\textsf{or}}}}$ ${{\color{#C04C21}\tiny{\textsf{expressions,}}}}$ ${{\color{#C04C21}\tiny{\textsf{so}}}}$ ${{\color{#C04C21}\tiny{\textsf{do}}}}$ ${{\color{#C04C21}\tiny{\textsf{not}}}}$ ${{\color{#C04C21}\tiny{\textsf{be}}}}$ ${{\color{#C04C21}\tiny{\textsf{surprised}}}}$ ${{\color{#C04C21}\tiny{\textsf{if}}}}$ ${{\color{#C04C21}\tiny{\textsf{i}}}}$ ${{\color{#C04C21}\tiny{\textsf{ask}}}}$ ${{\color{#C04C21}\tiny{\textsf{you}}}}$ ${{\color{#C04C21}\tiny{\textsf{to}}}}$ ${{\color{#C04C21}\tiny{\textsf{translate}}}}$ ${{\color{#C04C21}\tiny{\textsf{or}}}}$ ${{\color{#C04C21}\tiny{\textsf{explain}}}}$ ${{\color{#C04C21}\tiny{\textsf{what}}}}$ ${{\color{#C04C21}\tiny{\textsf{you}}}}$ ${{\color{#C04C21}\tiny{\textsf{mean.}}}}$
