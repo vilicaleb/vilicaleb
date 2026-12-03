@@ -283,10 +283,6 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <
 
 <br><br>
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2c6623ca-43a3-4f92-af03-148a2449c931" />
-
-<br><br>
-
 <!-- spotify -->
 <div align="center"> 
 <details>
@@ -299,10 +295,14 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <
 
 [ellernate (ellercaleb) music playlist](https://open.spotify.com/playlist/6zduCBiYeGSQl9RXv0AhXa?si=-9WKFOrnSniEFszPkPki2Q&utm_source=copy-link&pi=Br-Q1H5OS6eCL)
 
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31eom75drrelz6g7btz64vg363ou&cover_image=true&theme=spotify-embed&show_offline=true&background_color=ffffff&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false&mode=light)](https://github.com/kittinan/spotify-github-profile)
+
 <br>
 </details>
 <!-- spotify -->
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31eom75drrelz6g7btz64vg363ou&cover_image=true&theme=spotify-embed&show_offline=true&background_color=ffffff&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false&mode=light)](https://github.com/kittinan/spotify-github-profile)
+<br><br>
 
-<img width="100" alt="image" src="https://github.com/user-attachments/assets/27991716-d524-44a8-ab64-a34fa0082a47" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2c6623ca-43a3-4f92-af03-148a2449c931" />
+
+<br><br>
