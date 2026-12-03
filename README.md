@@ -64,12 +64,6 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𝓦σʋld⠀ỿσʋ⠀dꪱᥱ⠀tσnꪱgh
 </details>
 
 <br><br>
- 
-<p align="center">
-<a href="https://hits.sh/github.com/vilicaleb/hits/"><img alt="Hits" src="https://hits.sh/github.com/vilicaleb/hits.svg?label=views&extraCount=1439&color=bf4a21&labelColor=c48326"/></a>
-<a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fyourlocalellernated"><img src="https://api.visitorbadge.io/api/combined?path=https%3A%2F%2Fgithub.com%2Fyourlocalellernate&label=stealing%20robux&labelColor=%23c48326&countColor=%23bf4a21&style=plastic&labelStyle=lower" /></a>
-
-<br><br>
 
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/e69aef95-c853-4ee3-ab56-5836aacc68ec" />
 
@@ -291,6 +285,14 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <
 <a href="https://pronouns.cc/@vilicaleb"><picture><img width="150" alt="image" src="https://github.com/user-attachments/assets/85f61b24-28d5-4e13-ba1f-5e9a82f7eb56" /></picture> </a>
 <a href="https://en.pronouns.page/@vilibyte"><picture><img width="150" alt="image" src="https://github.com/user-attachments/assets/1860f004-2761-44f4-881b-166d4923ccbf" /></picture> </a>
 <!-- clickers -->
+
+<br><br>
+
+<!-- badges -->
+<p align="center">
+<a href="https://hits.sh/github.com/vilicaleb/hits/"><img alt="Hits" src="https://hits.sh/github.com/vilicaleb/hits.svg?label=views&extraCount=1439&color=bf4a21&labelColor=c48326"/></a>
+<a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fyourlocalellernated"><img src="https://api.visitorbadge.io/api/combined?path=https%3A%2F%2Fgithub.com%2Fyourlocalellernate&label=stealing%20robux&labelColor=%23c48326&countColor=%23bf4a21&style=plastic&labelStyle=lower" /></a>
+<!-- badges -->
 
 <br><br>
 
