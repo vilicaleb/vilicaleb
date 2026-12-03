@@ -254,24 +254,6 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” please it triggers me.
 </details>
 <!-- boundaries -->
 
-<!-- stamps -->
-<div align="left"> <details>
-<summary>${{\color{#C04C21}\huge{\textsf{𓏏𓏏⠀⠀⠀⠀stamps}}}}$</summary> 
-<br>
-
-<img width="99" alt="image" src="https://github.com/user-attachments/assets/df1e3e4b-40db-4737-b061-5af7375259ac" />
-<img width="99" alt="image" src="https://github.com/user-attachments/assets/bb689476-444f-417d-8b31-e3baf079c8a1" />
-<br>
-<img width="99" alt="image" src="https://github.com/user-attachments/assets/ff8e5250-0cfc-408a-866d-960ae0cf6002" />
-
-<br>
-
-> image here idk wait <br>
-
-<br>
-</details>
-<!-- stamps -->
-
 <br><br>
 
 <p align="center">
@@ -315,30 +297,3 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” please it triggers me.
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31eom75drrelz6g7btz64vg363ou&cover_image=true&theme=spotify-embed&show_offline=true&background_color=ffffff&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false&mode=light)](https://github.com/kittinan/spotify-github-profile)
 
 <img width="100" alt="image" src="https://github.com/user-attachments/assets/27991716-d524-44a8-ab64-a34fa0082a47" />
-
-a = ⍺ᩘ̫
-b = b̴̰
-c =  𝚌
-d = ძִ
-e = ᧉᩚׅ
-f = ƒ
-g = 𝗀
-h = Ჩ
-i = ꚤ᤻
-j = ʝ
-k = ӄᩘ
-l = ℓ⵿
-m = 𑜀ᩘ
-n = η
-o = 𖹭
-p = թᩧ
-q = գ
-r = 𐑾
-s = 𑂘
-t = ȶ 
-u = ᥳᩧ᳞
-v = v͟
-w = ᨰ᩠ׂׅ࠭
-x = ᥊ׁׅ
-y = ყ
-z = ʑ
