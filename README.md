@@ -40,7 +40,7 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀⠀⠀gg.⠀⠀⋮⠀⠀𝒸aleb²⁴⁴�
 <summary>${{\color{#C04C21}\normalsize{\textsf{⠀⠀𓏏𓏏⠀⠀⠀⠀◠⠀⠀⠀⠀𝒻ყ𝒾⠀⠀ `⠀⠀⠀⠀✚}}}}$</summary> 
 <br>
 
-> i do not fictionkin caleb244 at all but its fine to call me caleb i guess?? <br>
+> PLEASE STOP MAN I DO NOT FICTIONKIN CALEB244 OR FOLLOW CALEB244s (actual) ACTIONS, I JUST REALLY LIKE HIS AVATAR LOL. <br>
 
 > cadenlyscott everywhere i think. <br>
 
