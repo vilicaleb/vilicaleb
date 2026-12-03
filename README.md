@@ -3,6 +3,7 @@
 <br>
 
 > best viewed on devices with big screens. <br>
+> works well on light and dark mode. <br>
 
 <br>
 </details>
