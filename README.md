@@ -4,7 +4,7 @@
 <br><br>
 
 <p align="center">
-${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀νιℓιcaℓɛɓ⠀⠀𓎢𓎠𓎡⠀⠀}}}}$ <br>
+${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀v͟ꚤlʝ𝚌⍺ᩘℓ⵿b⠀⠀𓎢𓎠𓎡⠀⠀}}}}$ <br>
 <p align="center">
 ${{\color{#C04C21}\tiny{\textsf{extremely loves mm12.}}}}$ <br>
 <p align="center">
@@ -308,4 +308,29 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” please it triggers me.
 
 <img width="100" alt="image" src="https://github.com/user-attachments/assets/27991716-d524-44a8-ab64-a34fa0082a47" />
 
-changing the font to this later α ɓ c ძ ε ƒ ɠ Ჩ ι ℓ ო σ ρ ა ƚ υ ν ω ყ .ᐟ .ᐣ
+a = ⍺ᩘ̫
+b = b̴̰
+c =  𝚌
+d = ძִ
+e = ᧉᩚׅ
+f = ƒ
+g = 𝗀
+h = Ჩ
+i = ꚤ᤻
+j = ʝ
+k = ӄᩘ
+l = ℓ⵿
+m = 𑜀ᩘ
+n = η
+o = 𖹭
+p = թᩧ
+q = գ
+r = 𐑾
+s = 𑂘
+t = ȶ 
+u = ᥳᩧ᳞
+v = v͟
+w = ᨰ᩠ׂׅ࠭
+x = ᥊ׁׅ
+y = ყ
+z = ʑ
