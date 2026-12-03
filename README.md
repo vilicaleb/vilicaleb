@@ -2,7 +2,7 @@
 <summary>${{\color{#C04C21}\tiny{\textsf{⠀⠀𓏏𓏏⠀⠀note}}}}$</summary> 
 <br>
 
-> better view on computer. <br>
+> best viewed on devices with big screens. <br>
 
 <br>
 </details>
