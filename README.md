@@ -4,7 +4,8 @@
 <br><br>
 
 <p align="center">
-${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀𝓋ı𝓁ı𝒸a𝓁ɛ𝒷⠀⠀𓎢𓎠𓎡⠀⠀}}}}$ <br>
+ α ɓ c ძ ε ƒ ɠ Ჩ ι ℓ ო σ ρ ა ƚ υ ν ω ყ
+${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀νιℓιcaℓɛɓ⠀⠀𓎢𓎠𓎡⠀⠀}}}}$ <br>
 ${{\color{#C04C21}\tiny{\textsf{do not call me ipineapple /srs}}}}$ <br>
 ${{\color{#C04C21}\Huge{\textsf{゛ ⸝⸝⠀⠀⠀⠀⠀gg.⠀⠀⋮⠀⠀𝒸aleb²⁴⁴⠀⠀⠀⠀⌣⌣⠀⠀⠀⿻ }}}}$ <br>
 
