@@ -110,44 +110,6 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 > i do bite. (kidding)
 
-<hr>
-
-${{\color{#C04C21}\tiny{\textsf{im really overwelmed sometimes if i talk to many people at the same time.}}}}$ <br>
-
-${{\color{#C04C21}\tiny{\textsf{please be patient with me, its overwhelming when people rush me.}}}}$ <br>
-
-<hr>
-
-${{\color{#C04C21}\tiny{\textsf{very free on weekdays before 5pm}}}}$ <br>
-${{\color{#C04C21}\tiny{\textsf{mon, tue, wed, thu, sometimes sat.}}}}$ <br>
-
-<br>
-
-<div align="center"> <details>
-<summary>${{\color{#C04C21}\huge{\textsf{psychological, ect.}}}}$</summary>
-<br>
-
-${{\color{#C04C21}\normalsize{\textsf{maladaptive perfectionism}}}}$ <br>
-
-${{\color{#C04C21}\normalsize{\textsf{emotional dysregulation}}}}$ <br>
-
-${{\color{#C04C21}\normalsize{\textsf{social hypervigilance}}}}$ <br>
-
-${{\color{#C04C21}\normalsize{\textsf{rapid mood swing}}}}$ <br>
-
-${{\color{#C04C21}\normalsize{\textsf{emotional shifts}}}}$ <br>
-
-${{\color{#C04C21}\normalsize{\textsf{overthinker}}}}$ <br>
-
-<hr>
-
-${{\color{#C04C21}\normalsize{\textsf{suspected depression}}}}$ <br>
-
-${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
-
-<br>
-</details>
-
 <br>
 </details>
 <!-- before you interact-->
@@ -193,6 +155,31 @@ ${{\color{#C04C21}\tiny{\textsf{i like every ship in mm12.}}}}$ <br>
 ${{\color{#C04C21}\tiny{\textsf{if you dont like one, lmk i will be careful from mentioning one.}}}}$ <br>
 
 <sub><sub> ${{\color{#C04C21}\tiny{\textsf{i like being degraded and called a good boy by my friends, ok sorry i dont think anyone should know this shit.}}}}$ </sub><sub> <br>
+
+<div align="center"> <details>
+<summary>${{\color{#C04C21}\huge{\textsf{psychological, ect.}}}}$</summary>
+<br>
+
+${{\color{#C04C21}\normalsize{\textsf{maladaptive perfectionism}}}}$ <br>
+
+${{\color{#C04C21}\normalsize{\textsf{emotional dysregulation}}}}$ <br>
+
+${{\color{#C04C21}\normalsize{\textsf{social hypervigilance}}}}$ <br>
+
+${{\color{#C04C21}\normalsize{\textsf{rapid mood swing}}}}$ <br>
+
+${{\color{#C04C21}\normalsize{\textsf{emotional shifts}}}}$ <br>
+
+${{\color{#C04C21}\normalsize{\textsf{overthinker}}}}$ <br>
+
+<hr>
+
+${{\color{#C04C21}\normalsize{\textsf{suspected depression and ocpd.}}}}$ <br>
+
+${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
+
+<br>
+</details>
 
 <br>
 <p align="center">
