@@ -67,7 +67,7 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𝓦σʋld⠀ỿσʋ⠀dꪱᥱ⠀tσnꪱgh
 <br><br>
 
 <div align="center"> <details>
-<summary>${{\color{#C04C21}\tiny{\textsf{⠀⠀𓏏𓏏⠀⠀⠀⠀nominations}}}}$</summary> 
+<summary>${{\color{#C04C21}\tiny{\textsf{⠀⠀𓏏𓏏⠀⠀ ཻུ۪♡⠀⠀⠀𓂃⠀nominations⠀⠀◞  ﹕}}}}$</summary> 
 <br>
 
 > [@pt-hall-of-fans](https://github.com/pt-hall-of-fans) - biggest fan of caleb244
