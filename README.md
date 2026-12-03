@@ -48,7 +48,7 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𝓦σʋld⠀ỿσʋ⠀dꪱᥱ⠀tσnꪱgh
 <summary>${{\color{#C04C21}\normalsize{\textsf{⠀⠀𓏏𓏏⠀⠀⠀⠀◠⠀⠀⠀⠀𝒻ყ𝒾⠀⠀ `⠀⠀⠀⠀✚}}}}$</summary> 
 <br>
 
-> PLEASE STOP MAN I DO NOT FICTIONKIN CALEB244 OR FOLLOW CALEB244s (actual) ACTIONS, I JUST REALLY LIKE HIS AVATAR LOL. <br>
+> PLEASE STOP MAN I DO NOT FICTIONKIN CALEB244 OR FOLLOW CALEB244s ACTIONs, I JUST REALLY LIKE HIS AVATAR LOL. <br>
 
 > cadenlyscott everywhere i think. <br>
 
