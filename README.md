@@ -98,7 +98,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 > if you use typing quirks, im completely fine with it. though i may not understand certain words or expressions, so i sometimes ask you to translate or explain what you mean.
 
-> i am not a tsundere or whatever, i have no clue how i supposedly act like one. WHAT makes you think i am? maybe because i can uhhh be lying or a little difficult sometimes, but that does not make me one. stop assigning me random character tropes??😭
+> i am not a tsundere, yandere, or dere whatever, i have no clue what makes YOU think how i act like one. PLEASE stop assigning me random character tropes??😭
 
 > i somtimes like cuddling or being affectionate. however, please let me know if you are uncomfortable with me sitting too near or being too affectionate. 
 
