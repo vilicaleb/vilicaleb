@@ -1,10 +1,6 @@
 <p align="center">
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/42fdf66c-9bdb-46f5-81e1-3fa521ef78bb" />
 
-<br><br>
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/e899fded-cedf-4b40-8b2e-bd6ae7489b53" />
-<br><br>
-
 <p align="center">
 ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀v͟ꚤlʝ𝚌⍺ᩘℓ⵿b⠀⠀𓎢𓎠𓎡⠀⠀}}}}$ <br>
 <p align="center">
@@ -56,6 +52,11 @@ ${{\color{#C04C21}\Huge{\textsf{゛ ⸝⸝⠀⠀⠀⠀⠀gg.⠀⠀⋮⠀⠀𝒸a
 
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/e69aef95-c853-4ee3-ab56-5836aacc68ec" />
 
+<br><br>
+
+<p align="center">
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/e899fded-cedf-4b40-8b2e-bd6ae7489b53" />
+ 
 <br><br>
 
 <p align="center">
@@ -270,6 +271,11 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” please it triggers me.
 <br>
 </details>
 <!-- stamps -->
+
+<br><br>
+
+<p align="center">
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/e899fded-cedf-4b40-8b2e-bd6ae7489b53" />
 
 <br><br>
 
