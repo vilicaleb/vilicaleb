@@ -2,6 +2,8 @@
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/42fdf66c-9bdb-46f5-81e1-3fa521ef78bb" />
 
 <br><br>
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/e899fded-cedf-4b40-8b2e-bd6ae7489b53" />
+<br><br>
 
 <p align="center">
 ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀v͟ꚤlʝ𝚌⍺ᩘℓ⵿b⠀⠀𓎢𓎠𓎡⠀⠀}}}}$ <br>
