@@ -240,9 +240,9 @@ ${{\color{#C04C21}\tiny{\textsf{dni caleb244 dick riders, e kittens or whtevr}}}
 <summary>${{\color{#C04C21}\huge{\textsf{𝘽𝙊𝙐𝙉𝘿𝘼𝙍𝙄𝙀𝙎}}}}$</summary>
 <br>
 
-${{\color{#C04C21}\tiny{\textsf{do not treat me like im your f/o, im taken and it makes me uncomfortable.}}}}$ <br>
-
 ${{\color{#C04C21}\tiny{\textsf{do not call me sexy or hot, its really weird to hear from a random person or new friend. its fine to use to use those on me if you are close but if i say stop, then stop bud.}}}}$ <br>
+
+${{\color{#C04C21}\tiny{\textsf{if i have a cosplay you yume with, do not treat me as your f/o, i am a real person behind the screen.}}}}$ <br>
 
 ${{\color{#C04C21}\tiny{\textsf{do not force your religion up my throat, sharing info about it is fine.}}}}$ <br>
 
