@@ -32,7 +32,7 @@ ${{\color{#C04C21}\tiny{\textsf{extremely loves mm12.}}}}$ <br>
 <br>
 
 <p align="center">
-${{\color{#C04C21}\Huge{\textsf{⠀⠀⠀⠀gg.⠀⠀⋮⠀⠀𝒸aleb²⁴⁴⠀⠀⠀⠀⌣⌣⠀⠀⠀⿻ }}}}$ <br>
+${{\color{#C04C21}\Huge{\textsf{⠀⠀𝓦σʋld⠀ỿσʋ⠀dꪱᥱ⠀tσnꪱght  ◞⠀𝖿σr⠀lσѵᥱ⠀⠀⌣⌣⠀⠀⠀⿻ }}}}$ <br>
 
 <br>
 
@@ -56,11 +56,6 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀⠀⠀gg.⠀⠀⋮⠀⠀𝒸aleb²⁴⁴�
 </details>
 
 <br><br>
-
-<p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=VT323&duration=1000&pause=1000&color=C04C21&width=435&lines=Doesn't+matter+how+my+moments+were+defined;Doesn%E2%80%99t+matter+how+I+fought+to+stay+alive;Doesn't+matter+what+I+had+to+sacrifice;If+it+was+hard+to+see+for+you;And+all+my+dreams%2C+and+all+my+fears;And+all+my+friends%2C+and+all+my+tears;And+all+the+years+I+spent+sincere;You'll+read+the+eulogy;And+you%E2%80%99ll+tell+them+just+how+effortless+I+lived+then;And+you'll+fill+in+all+the+gaps+where+you+were+missing;And+you'll+mourn+me+in+your+story;Just+like+you+mourned+me+to+my+face;And+then+you'll+t%D0%B5ll+them+that+I+miss+you;And+you+won't+even+say+my+nam%D0%B5;When+I+die%2C+they+will+bury+me+a+woman;While+I+lie+still+and+restless;Breaking+silent+in+my+casket;Let+me+rest+inside+your+peace%2C+in+your+memory;Perfectly+positioned+how+you+wanted+me;Cause+once+you+bury+me%2C+you+can+forget+me." alt="Typing SVG" /></a>
-
-<br>
  
 <p align="center">
 <a href="https://hits.sh/github.com/yourlocalellernate/hits/"><img alt="Hits" src="https://hits.sh/github.com/yourlocalellernate/hits.svg?style=plastic&label=killing%20vilichud&color=bf4a21&labelColor=c48326"/></a>
