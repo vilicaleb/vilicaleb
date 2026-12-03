@@ -1,3 +1,11 @@
+<div align="left"> <details>
+<summary>${{\color{#C04C21}\tiny{\textsf{⠀⠀𓏏𓏏⠀⠀note}}}}$</summary> 
+<br>
+
+> better view on computer. <br>
+
+<br>
+</details>
 <p align="center">
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/42fdf66c-9bdb-46f5-81e1-3fa521ef78bb" />
 
