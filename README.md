@@ -11,7 +11,7 @@ ${{\color{#C04C21}\Huge{\textsf{゛ ⸝⸝⠀⠀⠀⠀⠀gg.⠀⠀⋮⠀⠀𝒸a
 <div align="center">
 <table> 
 <tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀෭෭⠀scott⠀⠀leo⠀⠀caden⠀⠀caleb⠀⠀▬▭⠀}}}}$</td>
+<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀⪩ ⪨⠀⠀⠀⠀scott⠀⠀leo⠀⠀caden⠀⠀caleb⠀⠀▬▭⠀}}}}$</td>
 </tr>
 </table>
 </div>
