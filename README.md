@@ -192,7 +192,7 @@ ${{\color{#C04C21}\normalsize{\textsf{overthinker}}}}$ <br>
 
 <hr>
 
-${{\color{#C04C21}\normalsize{\textsf{suspected depression and ocpd.}}}}$ <br>
+${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <br>
 
 ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 
