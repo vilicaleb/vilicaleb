@@ -2,6 +2,7 @@
 <summary>${{\color{#C04C21}\tiny{\textsf{⠀⠀𓏏𓏏⠀⠀note}}}}$</summary> 
 <br>
 
+> <sub> do not take inspo on my readme without my permission. <sub> <br>
 > best viewed on devices with big screens. <br>
 > works well on light and dark mode. <br>
 
@@ -58,8 +59,6 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𝓦σʋld⠀ỿσʋ⠀dꪱᥱ⠀tσnꪱgh
 > <sub> PLEASE STOP MAN I DO NOT FICTIONKIN CALEB244 I JUST REALLY LIKE HIS AVATAR LOL. <sub> <br>
 
 > <sub> cadenlyscott everywhere i think. <sub> <br>
-
-> <sub> do not take heavy inspo on my readme. <sub> <br>
 
 > <sub> bmf if you like mm12 or have the same interest. <sub> <br>
 
