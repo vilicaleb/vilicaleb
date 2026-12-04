@@ -108,7 +108,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 > <sub> if you use typing quirks, im completely fine with it. though i may not understand certain words or expressions, so i sometimes ask you to translate or explain what you mean. <sub>
 
-> <sub> i am not a tsundere, yandere, or dere whatever, i have no clue what makes YOU think how i act like one. PLEASE stop assigning me random character tropes??😭 <sub>
+> <sub> i am not a tsundere, yandere, or dere whatever, no clue what makes YOU think how i act like one. stop assigning me random character tropes or i will fucking obliterate you jerk /hj <sub>
 
 > <sub> i somtimes like cuddling or being affectionate. however, please let me know if you are uncomfortable with me sitting too near or being too affectionate. <sub>
 
