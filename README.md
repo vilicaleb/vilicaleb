@@ -57,15 +57,15 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𝓦σʋld⠀ỿσʋ⠀dꪱᥱ⠀tσnꪱgh
 
 > PLEASE STOP MAN I DO NOT FICTIONKIN CALEB244 OR FOLLOW CALEB244s ACTIONs, I JUST REALLY LIKE HIS AVATAR LOL. <br>
 
-> cadenlyscott everywhere i think. <br>
+> <sub> cadenlyscott everywhere i think. <sub> <br>
 
-> do not take heavy inspo on my readme. <br>
+> <sub> do not take heavy inspo on my readme. <sub> <br>
 
-> bmf if you like mm12 or have the same interest. <br>
+> <sub> bmf if you like mm12 or have the same interest. <sub> <br>
 
-> i follow back late in my alt due to me doing other stuff outside sorry lol. <br>
+> <sub> i follow back late in my alt due to me doing other stuff outside sorry lol. <sub> <br>
 
-> i do not condone caleb244s actions at all, im aware hes a fuckass messed up bad person. by what i know im pretty sure he is a transphobe and other bad stuff if you didnt research about this, there is some forums caleb posted that mentions “tranny” and other things discriminating against trans or homos. <br>
+> <sub> i do not condone caleb244s actions at all, im aware hes a fuckass messed up bad person. by what i know im pretty sure he is a transphobe and other bad stuff if you didnt research about this, there is some forums caleb posted that mentions “tranny” and other things discriminating against trans or homos. <sub> <br>
 
 <br>
 </details>
