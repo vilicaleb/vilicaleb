@@ -88,13 +88,6 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𝓦σʋld⠀ỿσʋ⠀dꪱᥱ⠀tσnꪱgh
 
 <p align="center">
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/e899fded-cedf-4b40-8b2e-bd6ae7489b53" />
- 
-<br><br>
-
-<p align="center">
-${{\color{#C04C21}\Huge{\textsf{𓎢𓎠𓎟𓎠𓎡⠀⠀poly taken⠀⠀― :: ノ `  }}}}$ <br>
-${{\color{#C04C21}\tiny{\textsf{◠⠀⠀⠀⠀‎18+ iwc⠀⠀⠀⠀︵⠀⠀⠀⠀𓎢𓎠𓎟𓎠𓎡}}}}$ <br>
-${{\color{#C04C21}\Huge{\textsf{⠀⠀⠀⠀⠀⠀⠀  𝙑𝙄𝙇𝙄𝘾𝘼𝙇𝙀𝘽 𝙎𝙐𝙋𝙍𝙀𝙈𝘼𝘾𝙔⠀⠀⠀⠀𓂅⠀ ⠀ }}}}$ <br>
 
 <br><br>
 
