@@ -55,7 +55,7 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𝓦σʋld⠀ỿσʋ⠀dꪱᥱ⠀tσnꪱgh
 </summary> 
 <br>
 
-> PLEASE STOP MAN I DO NOT FICTIONKIN CALEB244 OR FOLLOW CALEB244s ACTIONs, I JUST REALLY LIKE HIS AVATAR LOL. <br>
+> <sub> PLEASE STOP MAN I DO NOT FICTIONKIN CALEB244 I JUST REALLY LIKE HIS AVATAR LOL. <sub> <br>
 
 > <sub> cadenlyscott everywhere i think. <sub> <br>
 
