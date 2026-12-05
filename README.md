@@ -155,6 +155,112 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 > <sub> text <sub>
 
+<br><br>
+
+<!-- text -->
+<div align="center"> 
+<details>
+<summary>${{\color{#C04C21}\normalsize{\textsf{text}}}}$</summary>
+<br>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+<br>
+</details>
+<!-- text -->
+
+<br><br>
+
+<!-- text -->
+<div align="center"> 
+<details>
+<summary>${{\color{#C04C21}\normalsize{\textsf{text}}}}$</summary>
+<br>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+<br>
+</details>
+<!-- text -->
+
+<br><br>
+
+<br><br>
+
+<!-- text -->
+<div align="center"> 
+<details>
+<summary>${{\color{#C04C21}\normalsize{\textsf{text}}}}$</summary>
+<br>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+<br>
+</details>
+<!-- text -->
+
+<br><br>
+
+<!-- text -->
+<div align="center"> 
+<details>
+<summary>${{\color{#C04C21}\normalsize{\textsf{text}}}}$</summary>
+<br>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+> <sub> text <sub>
+
+<br>
+</details>
+<!-- text -->
+
 <sub><sub> i like being degraded and called a good boy by my friends, ok sorry i dont think anyone should know this shit. </sub><sub> <br>
 
 <div align="center"> <details>
