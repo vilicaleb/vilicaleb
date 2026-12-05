@@ -2,7 +2,7 @@
 <summary>${{\color{#C04C21}\tiny{\textsf{⠀⠀𓏏𓏏⠀⠀note}}}}$</summary> 
 <br>
 
-> <sub> do not take inspo on my readme without my permission. <sub> <br>
+> do not take inspo on my readme without my permission. <br>
 > best viewed on devices with big screens. <br>
 > works well on light and dark mode. <br>
 
