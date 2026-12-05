@@ -27,7 +27,7 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀v͟ꚤlʝ𝚌⍺ᩘlᥱb
 <br>
 
 <p align="center">
-${{\color{#C04C21}\tiny{\textsf{extremely loves mm12.}}}}$ <br>
+${{\color{#C04C21}\normalsize{\textsf{extremely loves mm12.}}}}$ <br>
 
 <br>
 
