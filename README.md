@@ -106,17 +106,17 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 > <sub> english speaker. <sub>
 
-> <sub> if you use typing quirks, im completely fine with it. though i may not understand certain words or expressions, so i sometimes ask you to translate or explain what you mean. <sub>
+> <sub> i CAN be really kind or mean depending on my first impression of you. i tend to be more welcoming towards people i immediately get along with, though i might come across as distant, blunt or somewhat unfriendly towards people i have not warmed up to yet. first impressions matter to me more than you might think. <sub>
+
+> <sub> i do not really show excitement in text, do not mistake my lack of enthusiasm for disinterest. i enjoy talking to you even if my replies seem dry, short or uninterested. i have a hard time expressing excitement through texts sorry. <sub>
 
 > <sub> i am not a tsundere, yandere, or dere whatever, no clue what makes YOU think how i act like one. stop assigning me random character tropes or i will fucking obliterate you jerk /hj <sub>
 
+> <sub> if you use typing quirks, im completely fine with it. though i may not understand certain words or expressions, so i sometimes ask you to translate or explain what you mean. <sub>
+
 > <sub> i somtimes like cuddling or being affectionate. however, please let me know if you are uncomfortable with me sitting too near or being too affectionate. <sub>
 
-> <sub> i CAN be really kind or mean depending on my first impression of you. i tend to be more welcoming towards people i immediately get along with, though i might come across as distant, blunt or somewhat unfriendly towards people i have not warmed up to yet. first impressions matter to me more than you might think. <sub>
-
 > <sub> i do not always make sexual jokes, it is not really my thing most of the time haha. i would rather joke around about other things than that. <sub>
-
-> <sub> i do not really show excitement in text, do not mistake my lack of enthusiasm for disinterest. i enjoy talking to you even if my replies seem dry, short or uninterested. i have a hard time expressing excitement through texts sorry. <sub>
 
 > <sub> i do bite. (kidding) <sub>
 
