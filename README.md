@@ -141,30 +141,21 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <summary>${{\color{#C04C21}\huge{\textsf{ 𝙄𝙉𝙁𝙊 𓎢𓎠𓎟𓎠𓎡 }}}}$<picture><img width="150" height="100" alt="image" src="https://github.com/user-attachments/assets/3df88dfb-7597-4698-a74e-8c399dc6b600" /></picture> </summary>
 <br>
 
-<p align="center">
-${{\color{#C04C21}\normalsize{\textsf{AST⠀⠀UTC+3.}}}}$ <br>
+> <sub> text <sub>
 
-<br>
+> <sub> text <sub>
 
-<p align="center">
-${{\color{#C04C21}\normalsize{\textsf{extrovert}}}}$ <br>
-${{\color{#C04C21}\normalsize{\textsf{isfp · eii · sp9 9w8 · sp/so · 927 · rLuan}}}}$ <br>
-${{\color{#C04C21}\normalsize{\textsf{virgo.}}}}$ <br>
- 
-<br>
+> <sub> text <sub>
 
-<p align="center">
-${{\color{#C04C21}\normalsize{\textsf{in a relationship with 3}}}}$ <br>
+> <sub> text <sub>
 
-<br>
+> <sub> text <sub>
 
-<p align="center">
-${{\color{#C04C21}\normalsize{\textsf{strictly male terms⠀⠀⠀⠀gender neutral is fine.}}}}$ <br>
+> <sub> text <sub>
 
-${{\color{#C04C21}\tiny{\textsf{i like every ship in mm12.}}}}$ <br>
-${{\color{#C04C21}\tiny{\textsf{if you dont like one, lmk i will be careful from mentioning one.}}}}$ <br>
+> <sub> text <sub>
 
-<sub><sub> ${{\color{#C04C21}\tiny{\textsf{i like being degraded and called a good boy by my friends, ok sorry i dont think anyone should know this shit.}}}}$ </sub><sub> <br>
+<sub><sub> i like being degraded and called a good boy by my friends, ok sorry i dont think anyone should know this shit. </sub><sub> <br>
 
 <div align="center"> <details>
 <summary>${{\color{#C04C21}\huge{\textsf{psychological, ect.}}}}$</summary>
