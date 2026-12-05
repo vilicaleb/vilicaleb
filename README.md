@@ -62,7 +62,7 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𝓦σʋld⠀ỿσʋ⠀dꪱᥱ⠀tσnꪱgh
 
 > <sub> bmf if you like mm12 or have the same interest. <sub> <br>
 
-> <sub> i follow back late in my alt due to me doing other stuff outside sorry lol. <sub> <br>
+> <sub> follow me and ill follow back on my alt. <sub> <br>
 
 > <sub> i do not condone caleb244s actions at all, im aware hes a fuckass messed up bad person. by what i know im pretty sure he is a transphobe and other bad stuff if you didnt research about this, there is some forums caleb posted that mentions “tranny” and other things discriminating against trans or homos. <sub> <br>
 
