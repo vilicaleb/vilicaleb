@@ -181,7 +181,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 </details>
 <!-- text -->
 
-<br><br>
+<br>
 
 <!-- text -->
 <div align="center"> 
@@ -207,9 +207,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 </details>
 <!-- text -->
 
-<br><br>
-
-<br><br>
+<br>
 
 <!-- text -->
 <div align="center"> 
@@ -235,7 +233,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 </details>
 <!-- text -->
 
-<br><br>
+<br>
 
 <!-- text -->
 <div align="center"> 
