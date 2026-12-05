@@ -153,9 +153,9 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 <br><br>
 
-> <sub> he/soul/corpse/prince/blood <sub>
+> <sub> he/soul/corpse/prince/blood <sub> <br>
 
-> <sub> i prefer he or soul. <sub>
+> <sub> i prefer he or soul. <sub> <br>
 
 <div align="center"> 
 <details>
@@ -173,6 +173,9 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 <br>
 
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/7715171a-e5e3-470b-828e-258e93bc8242" />
+
+<br>
 </div>
 
 <br><br>
@@ -308,7 +311,7 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 
 <br>
 <p align="center">
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/7715171a-e5e3-470b-828e-258e93bc8242" />
+
 <br>
 </details>
 <!-- about me -->
