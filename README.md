@@ -153,6 +153,9 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 <br><br>
 
+> <sub> he/soul/corpse/prince/blood <sub>
+
+> <sub> i prefer he or soul. <sub>
 
 <div align="center"> 
 <details>
@@ -168,11 +171,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <br>
 </details>
 
- <br>
-
-> <sub> text <sub>
-
-> <sub> text <sub>
+<br>
 
 </div>
 
