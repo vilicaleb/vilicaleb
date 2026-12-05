@@ -183,7 +183,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <!-- text -->
 <div align="center"> 
 <details>
-<summary>${{\color{#C04C21}\normalsize{\textsf{text}}}}$</summary>
+<summary>${{\color{#C04C21}\normalsize{\textsf{personality}}}}$</summary>
 <br>
 
 > <sub> text <sub>
@@ -209,7 +209,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <!-- text -->
 <div align="center"> 
 <details>
-<summary>${{\color{#C04C21}\normalsize{\textsf{text}}}}$</summary>
+<summary>${{\color{#C04C21}\normalsize{\textsf{interests}}}}$</summary>
 <br>
 
 > <sub> text <sub>
@@ -235,7 +235,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <!-- text -->
 <div align="center"> 
 <details>
-<summary>${{\color{#C04C21}\normalsize{\textsf{text}}}}$</summary>
+<summary>${{\color{#C04C21}\normalsize{\textsf{social info}}}}$</summary>
 <br>
 
 > <sub> text <sub>
@@ -261,7 +261,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <!-- text -->
 <div align="center"> 
 <details>
-<summary>${{\color{#C04C21}\normalsize{\textsf{text}}}}$</summary>
+<summary>${{\color{#C04C21}\normalsize{\textsf{extras}}}}$</summary>
 <br>
 
 > <sub> text <sub>
