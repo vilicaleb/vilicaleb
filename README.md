@@ -181,6 +181,31 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 > <sub> text <sub>
 
+<div align="center"> <details>
+<summary>${{\color{#C04C21}\normalsize{\textsf{psychological, ect.}}}}$</summary>
+<br>
+
+${{\color{#C04C21}\normalsize{\textsf{maladaptive perfectionism}}}}$ <br>
+
+${{\color{#C04C21}\normalsize{\textsf{emotional dysregulation}}}}$ <br>
+
+${{\color{#C04C21}\normalsize{\textsf{social hypervigilance}}}}$ <br>
+
+${{\color{#C04C21}\normalsize{\textsf{rapid mood swing}}}}$ <br>
+
+${{\color{#C04C21}\normalsize{\textsf{emotional shifts}}}}$ <br>
+
+${{\color{#C04C21}\normalsize{\textsf{overthinker}}}}$ <br>
+
+<hr>
+
+${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <br>
+
+${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
+
+<br>
+</details>
+
 <br>
 </details>
 <!-- text -->
@@ -265,31 +290,6 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 <sub><sub> i like being degraded and called a good boy by my friends, ok sorry i dont think anyone should know this shit. </sub><sub> <br>
 
-<div align="center"> <details>
-<summary>${{\color{#C04C21}\huge{\textsf{psychological, ect.}}}}$</summary>
-<br>
-
-${{\color{#C04C21}\normalsize{\textsf{maladaptive perfectionism}}}}$ <br>
-
-${{\color{#C04C21}\normalsize{\textsf{emotional dysregulation}}}}$ <br>
-
-${{\color{#C04C21}\normalsize{\textsf{social hypervigilance}}}}$ <br>
-
-${{\color{#C04C21}\normalsize{\textsf{rapid mood swing}}}}$ <br>
-
-${{\color{#C04C21}\normalsize{\textsf{emotional shifts}}}}$ <br>
-
-${{\color{#C04C21}\normalsize{\textsf{overthinker}}}}$ <br>
-
-<hr>
-
-${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <br>
-
-${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
-
-<br>
-</details>
-
 <br>
 <p align="center">
 
@@ -334,9 +334,7 @@ ${{\color{#C04C21}\tiny{\textsf{not really a dni but we not get along.}}}}$ <br>
 
 ${{\color{#C04C21}\tiny{\textsf{dni caleb244 dick riders, e kittens or whtevr}}}}$
 
-</details>
 <br>
-
 </details> 
 <!-- dni list -->
 
