@@ -52,10 +52,7 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𝓦σʋld⠀ỿσʋ⠀dꪱᥱ⠀tσnꪱgh
 
 > <sub> cadenlyscott everywhere i think. <sub> <br>
 
-
 > <sub> follow me and ill follow back on my alt. <sub> <br>
-
-> <sub> i do not condone caleb244s actions at all, im aware hes a fuckass messed up bad person. by what i know im pretty sure he is a transphobe and other bad stuff if you didnt research about this, there is a bunch of evidence, caleb discriminating against trans or homos including other. <sub> <br>
 
 <br>
 </details>
