@@ -243,7 +243,7 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 <summary>${{\color{#C04C21}\normalsize{\textsf{social info}}}}$</summary>
 <br>
 
-> <sub> text <sub>
+> <sub> innn my way i use dniucf as in do not interact unless comfy/close friend <sub>
 
 > <sub> text <sub>
 
