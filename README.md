@@ -149,7 +149,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 > <sub> speaks english only, in progress of learning spanish. <sub>
 
-> <sub> virgo // september twelfth. <sub>
+> <sub> virgo ┆ september twelfth. <sub>
 
 <br><br>
 
