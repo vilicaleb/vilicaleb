@@ -245,17 +245,11 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 
 > <sub> innn my way i use dniucf as in do not interact unless comfy/close friend <sub>
 
-> <sub> text <sub>
+> <sub> those who are included in myy comfy list: <sub>
 
-> <sub> text <sub>
+> <sub> noli/icarus, william, nathan, are17, jason, nick, wiv, <sub>
 
-> <sub> text <sub>
-
-> <sub> text <sub>
-
-> <sub> text <sub>
-
-> <sub> text <sub>
+> <sub> vin, valen, more later… <sub>
 
 <br>
 </details>
