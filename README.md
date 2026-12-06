@@ -47,16 +47,8 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𝓦σʋld⠀ỿσʋ⠀dꪱᥱ⠀tσnꪱgh
 <br>
 
 <div align="center"> <details>
-<summary> 
-<table> 
-<tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀𓏏𓏏⠀⠀⠀⠀⠀𝒻ყ𝒾⠀⠀ `⠀⠀⠀⠀✚⠀⠀}}}}$</td> 
-</tr> 
-</table> 
-</summary> 
+<summary>${{\color{#C04C21}\normalsize{\textsf{⠀⠀𓏏𓏏⠀⠀⠀⠀⠀𝒻ყ𝒾⠀⠀ `⠀⠀⠀⠀✚⠀⠀}}}}$</summary> 
 <br>
-
-> <sub> PLEASE STOP MAN I DO NOT FICTIONKIN CALEB244 I JUST REALLY LIKE HIS AVATAR LOL. <sub> <br>
 
 > <sub> cadenlyscott everywhere i think. <sub> <br>
 
