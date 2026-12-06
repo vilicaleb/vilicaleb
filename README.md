@@ -323,13 +323,7 @@ ${{\color{#C04C21}\tiny{\textsf{ABLEISTS}}}}$ <br>
 ${{\color{#C04C21}\tiny{\textsf{SEXISTS}}}}$ <br>
 ${{\color{#C04C21}\tiny{\textsf{HOMOPHOBES/TRANSPHOBES/QUEERPHOBES}}}}$ <br>
 
-${{\color{#C04C21}\tiny{\textsf{AI ARTISTS}}}}$ <br>
-
-${{\color{#C04C21}\tiny{\textsf{people who makes rape/sa jokes.}}}}$ <br>
-${{\color{#C04C21}\tiny{\textsf{people who makes sh jokes.}}}}$ <br>
-
-${{\color{#C04C21}\tiny{\textsf{people who thinks being sexual is funny.}}}}$ <br>
-${{\color{#C04C21}\tiny{\textsf{not really a dni but we not get along.}}}}$ <br>
+${{\color{#C04C21}\tiny{\textsf{ART THEFT, AI ART.}}}}$ <br>
 
 ${{\color{#C04C21}\tiny{\textsf{dni caleb244 dick riders, e kittens or whtevr}}}}$
 
