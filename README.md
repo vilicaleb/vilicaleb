@@ -63,17 +63,6 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𝓦σʋld⠀ỿσʋ⠀dꪱᥱ⠀tσnꪱgh
 
 <br><br>
 
-<div align="center"> <details>
-<summary>${{\color{#C04C21}\tiny{\textsf{⠀⠀𓏏𓏏⠀⠀ ཻུ۪♡⠀⠀⠀𓂃⠀nominations⠀⠀◞  ﹕}}}}$</summary> 
-<br>
-
-> [@pt-hall-of-fans](https://github.com/pt-hall-of-fans) - biggest fan of caleb244
-
-<br>
-</details>
-
-<br><br>
-
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/e69aef95-c853-4ee3-ab56-5836aacc68ec" />
 
 <br><br>
@@ -400,6 +389,16 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <
 <a href="https://hits.sh/github.com/vilicaleb/hits/"><img alt="Hits" src="https://hits.sh/github.com/vilicaleb/hits.svg?label=views&extraCount=1439&color=bf4a21&labelColor=c48326"/></a>
 <a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fyourlocalellernated"><img src="https://api.visitorbadge.io/api/combined?path=https%3A%2F%2Fgithub.com%2Fyourlocalellernate&label=stealing%20robux&labelColor=%23c48326&countColor=%23bf4a21&style=plastic&labelStyle=lower" /></a>
 <!-- badges -->
+
+<br><br>
+
+<div align="center"> <details>
+<summary>${{\color{#C04C21}\tiny{\textsf{⠀⠀𓏏𓏏⠀⠀ ཻུ۪♡⠀⠀⠀𓂃⠀nominations⠀⠀◞  ﹕}}}}$</summary> 
+<br>
+
+> [@pt-hall-of-fans](https://github.com/pt-hall-of-fans) - biggest fan of caleb244
+</details>
+
 
 <br><br>
 
