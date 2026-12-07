@@ -120,15 +120,13 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 <div align="center">
 
-> <sub> male. <sub>
-
 > <sub> arabian/asian. <sub>
 
 > <sub> speaks english only, in progress of learning spanish. <sub>
 
 > <sub> virgo ┆ september twelfth. <sub>
 
-<br><br>
+<br>
 
 > <sub> he/soul/corpse/prince/blood <sub> <br>
 
@@ -163,7 +161,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <summary>${{\color{#C04C21}\normalsize{\textsf{personality}}}}$</summary>
 <br>
 
-> <sub> text <sub>
+> <sub> extrovert, melancholic-choleric, <sub>
 
 > <sub> text <sub>
 
