@@ -161,7 +161,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <summary>${{\color{#C04C21}\normalsize{\textsf{personality}}}}$</summary>
 <br>
 
-> <sub> extrovert, melancholic-choleric, <sub>
+> <sub> extrovert, neutral evil, melancholic-choleric, <sub>
 
 > <sub> text <sub>
 
