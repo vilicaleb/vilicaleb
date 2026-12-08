@@ -118,34 +118,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <summary>${{\color{#C04C21}\huge{\textsf{ 𝙄𝙉𝙁𝙊 𓎢𓎠𓎟𓎠𓎡 }}}}$<picture><img width="150" height="100" alt="image" src="https://github.com/user-attachments/assets/3df88dfb-7597-4698-a74e-8c399dc6b600" /></picture> </summary>
 <br>
 
-<div align="center">
-
-> <sub> utc3+. <sub>
-
-> <sub> speaks english only, in progress of learning spanish. <sub>
-
-> <sub> virgo ┆ september twelfth. <sub>
-
-> <sub> he/soul/corpse/prince/blood <sub> <br>
-
-> <sub> i prefer he or soul. <sub> <br>
-
-<div align="center"> 
-<details>
-<summary> <sub> how does xenopronouns work?: <sub> </summary>
-<br>
-<sub><sub> subject: soul is going to the store. (instead of "he is going" or "they are going") </sub><sub> <br>
-<sub> object: i am going to walk with soul. (instead of "with him" or "with them") <sub> <br>
-<sub> possessive adjective: that is souls jacket. (instead of "his jacket" or "their jacket") <sub> <br>
-<sub> possessive pronoun: that book is souls. (instead of "his" or "theirs") <sub> <br>
-<sub> reflexive: soul made soulself a sandwich. (instead of "himself" or "themselves") <sub> <br>
-</details>
-
-</div>
-
-<br><br>
-
-<!-- text -->
+<!-- personality -->
 <div align="center"> 
 <details>
 <summary>${{\color{#C04C21}\normalsize{\textsf{personality}}}}$</summary>
@@ -189,12 +162,36 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 
 <br>
 </details>
-
 <br>
 </details>
-<!-- text -->
+<!-- personality -->
 
+<div align="center">
+
+> <sub> utc3+. <sub>
+
+> <sub> speaks english only, in progress of learning spanish. <sub>
+
+> <sub> virgo ┆ september twelfth. <sub>
+
+> <sub> he/soul/corpse/prince/blood <sub> <br>
+
+> <sub> i prefer he or soul. <sub> <br>
+
+<div align="center"> 
+<details>
+<summary> <sub> how does xenopronouns work?: <sub> </summary>
 <br>
+<sub><sub> subject: soul is going to the store. (instead of "he is going" or "they are going") </sub><sub> <br>
+<sub> object: i am going to walk with soul. (instead of "with him" or "with them") <sub> <br>
+<sub> possessive adjective: that is souls jacket. (instead of "his jacket" or "their jacket") <sub> <br>
+<sub> possessive pronoun: that book is souls. (instead of "his" or "theirs") <sub> <br>
+<sub> reflexive: soul made soulself a sandwich. (instead of "himself" or "themselves") <sub> <br>
+</details>
+
+</div>
+
+<br><br>
 
 <!-- text -->
 <div align="center"> 
