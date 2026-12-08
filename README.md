@@ -120,7 +120,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 <div align="center">
 
-> <sub> arabian/asian. <sub>
+> <sub> utc3+. <sub>
 
 > <sub> speaks english only, in progress of learning spanish. <sub>
 
