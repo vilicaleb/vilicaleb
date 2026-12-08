@@ -126,8 +126,6 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 > <sub> virgo ┆ september twelfth. <sub>
 
-<br>
-
 > <sub> he/soul/corpse/prince/blood <sub> <br>
 
 > <sub> i prefer he or soul. <sub> <br>
@@ -135,15 +133,11 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <div align="center"> 
 <details>
 <summary><sub> how does xenopronouns work?: <sub></summary>
-<br>
-
 > <sub><sub> subject: soul is going to the store. (instead of "he is going" or "they are going") </sub><sub> <br>
 > <sub> object: i am going to walk with soul. (instead of "with him" or "with them") <sub> <br>
 > <sub> possessive adjective: that is souls jacket. (instead of "his jacket" or "their jacket") <sub> <br>
 > <sub> possessive pronoun: that book is souls. (instead of "his" or "theirs") <sub> <br>
 > <sub> reflexive: soul made soulself a sandwich. (instead of "himself" or "themselves") <sub> <br>
-
-<br>
 </details>
 
 </div>
