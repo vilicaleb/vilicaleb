@@ -193,29 +193,21 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 
 <br><br>
 
-<!-- text -->
+<!-- interests -->
 <div align="center"> 
 <details>
 <summary>${{\color{#C04C21}\normalsize{\textsf{interests}}}}$</summary>
 <br>
 
-> <sub> text <sub>
+> <sub> maynadness2012 <sub>
 
-> <sub> text <sub>
+> <sub> roblox related stuff <sub>
 
-> <sub> text <sub>
-
-> <sub> text <sub>
-
-> <sub> text <sub>
-
-> <sub> text <sub>
-
-> <sub> text <sub>
+> <sub> black clover <sub>
 
 <br>
 </details>
-<!-- text -->
+<!-- interests -->
 
 <br>
 
@@ -263,10 +255,7 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 </details>
 <!-- text -->
 
-<sub><sub> i like being degraded and called a good boy by my friends, ok sorry i dont think anyone should know this shit. </sub><sub> <br>
-
 <br>
-<p align="center">
 
 <br>
 </details>
