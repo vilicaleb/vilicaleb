@@ -175,7 +175,7 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 
 <br>
 
-> <sub> utc3+. <sub>
+> <sub> for now my timezone is utc3+, though tomorrow im gonna travel to another country so it would be utc8+ there. <sub>
 
 > <sub> speaks english only, in progress of learning spanish. <sub>
 
