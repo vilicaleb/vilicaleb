@@ -165,6 +165,9 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 
 > <sub> virgo ┆ september twelfth. <sub>
 
+> <sub>⠀⠀scott⠀⠀jude⠀⠀caden⠀⠀caleb⠀⠀leo⠀⠀auzzie⠀⠀<sub>
+
+
 > <sub> he/soul/corpse/prince/blood <sub> <br>
 
 > <sub> i prefer he or soul. <sub> <br>
