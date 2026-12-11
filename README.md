@@ -168,14 +168,9 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 
 <div align="center">
 
-> <sub> i do fictionkin ellernate but do not refer me as “ell” or “nate” <sub> <br>
-> <sub> please only call me by my names so i dont get confused, <sub> <br>
-> <sub> i dont keep in mind who i fictionkin. <sub> <br>
-> <sub> but i will only allow my partners to call me nate. <sub>
-
 <br>
 
-> <sub> for now my timezone is utc3+, though tomorrow im gonna travel to another country so it would be utc8+ there. <sub>
+> <sub> for now my timezone is utc3+, though around 22:00 im gonna travel to another country so it would be utc8+ there. <sub>
 
 > <sub> speaks english only, in progress of learning spanish. <sub>
 
