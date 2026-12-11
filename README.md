@@ -19,7 +19,7 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀v͟ꚤlʝ𝚌⍺ᩘlᥱb
 <div align="center">
 <table> 
 <tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀⪩ ⪨⠀⠀⠀⠀scott⠀⠀leo⠀⠀caden⠀⠀caleb⠀⠀▬▭⠀}}}}$</td>
+<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀⪩ ⪨⠀⠀⠀⠀scott⠀⠀jude⠀⠀caden⠀⠀4+⠀⠀▬▭⠀}}}}$</td>
 </tr>
 </table>
 </div>
