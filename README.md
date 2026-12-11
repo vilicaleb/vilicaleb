@@ -126,17 +126,6 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 > <sub> extrovert, neutral evil, melancholic-choleric, lvfe. <sub>
 
-> <sub> text <sub>
-
-> <sub> text <sub>
-
-> <sub> text <sub>
-
-> <sub> text <sub>
-
-> <sub> text <sub>
-
-> <sub> text <sub>
 
 <div align="center"> <details>
 <summary>${{\color{#C04C21}\normalsize{\textsf{psychological, ect.}}}}$</summary>
