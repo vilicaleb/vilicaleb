@@ -301,8 +301,8 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <
 
 <!-- dni list -->
 <div align="left"> <details>
-<summary><picture><img width="150" height="100" alt="image" src="https://github.com/user-attachments/assets/08d84659-df86-4a7c-a829-5d1ed1ee014a" />
-</picture>${{\color{#C04C21}\huge{\textsf{ 𝘿𝙉𝙄 𓎢𓎠𓎟𓎠𓎡 }}}}$</summary>
+<summary> ${{\color{#C04C21}\huge{\textsf{ 𝘿𝙉𝙄 𓎢𓎠𓎟𓎠𓎡 }}}}$ <picture><img width="150" height="100" alt="image" src="https://github.com/user-attachments/assets/08d84659-df86-4a7c-a829-5d1ed1ee014a" />
+</picture> </summary>
 <br>
 
 <p align="left">
