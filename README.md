@@ -284,17 +284,17 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 <br>
 
 <p align="left">
-${{\color{#C04C21}\tiny{\textsf{no you can not suggest me to add something here.}}}}$ <br>
-${{\color{#C04C21}\tiny{\textsf{i only add what i know and what is bad}}}}$ <br>
 
-${{\color{#C04C21}\tiny{\textsf{RACISTS/XENOPHOBES}}}}$ <br>
-${{\color{#C04C21}\tiny{\textsf{ABLEISTS}}}}$ <br>
-${{\color{#C04C21}\tiny{\textsf{SEXISTS}}}}$ <br>
-${{\color{#C04C21}\tiny{\textsf{HOMOPHOBES/TRANSPHOBES/QUEERPHOBES}}}}$ <br>
+> <sub> transphobes, homophobes, queerphobes. <br>
+> transmeds, harmful transid. <sub> <br>
 
-${{\color{#C04C21}\tiny{\textsf{ART THEFT, AI ART.}}}}$ <br>
+> <sub> racists/xenophobes, ableists, sexists, ageists. <sub> <br>
 
-${{\color{#C04C21}\tiny{\textsf{dni caleb244 dick riders, e kittens or whtevr}}}}$
+> <sub> art stealers, ai artists <sub>
+
+> <sub> text <sub>
+
+> <sub> dni caleb244 dick riders, e kittens or whtevr <sub>
 
 <br>
 </details> 
