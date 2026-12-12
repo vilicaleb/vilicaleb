@@ -34,7 +34,7 @@ ${{\color{#C04C21}\normalsize{\textsf{extremely loves mm12.}}}}$ <br>
 <div align="center">
 <table> 
 <tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀gay⠀⠀asexual⠀⠀transgender⠀⠀tlt⠀⠀}}}}$</td>
+<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀gay⠀⠀asexual⠀⠀}}}}$</td>
 </tr>
 </table>
 </div>
