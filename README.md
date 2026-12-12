@@ -78,11 +78,6 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwec
 
 <br><br>
 
-<p align="center">
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/f17398e2-fbe1-4074-a61f-689dd3671e81" />
-
-<br><br>
-
 <!-- before you interact-->
 <p align="left">
 ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$ 
@@ -116,7 +111,22 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <div align="center">
 <table> 
 <tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀⠀෭෭⠀always iwecare for now⠀⠀▬▭⠀}}}}$</td>
+<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀⠀෭෭⠀text idk⠀⠀▬▭⠀}}}}$</td>
+</tr>
+</table>
+</div>
+
+<br><br>
+
+<p align="center">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f17398e2-fbe1-4074-a61f-689dd3671e81" />
+
+<br><br>
+
+<div align="center">
+<table> 
+<tr>
+<td>${{\color{#C04C21}\normalsize{\textsf{෭෭⠀⠀tetsttddt⠀⠀▬▭⠀}}}}$</td>
 </tr>
 </table>
 </div>
@@ -266,16 +276,6 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 <!-- about me -->
 
 <br><br>
-
-<div align="center">
-<table> 
-<tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{෭෭⠀⠀HE/HIM, OTHER PRONOUNS.⠀⠀▬▭⠀}}}}$</td>
-</tr>
-</table>
-</div>
-
-<br>
 
 <!-- dni list -->
 <div align="left"> <details>
