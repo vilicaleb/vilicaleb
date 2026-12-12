@@ -307,16 +307,16 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <
 
 > <sub> transphobes, homophobes, queerphobes, anti mogai<br>
 > transmeds, harmful transid <sub> <br>
-
+>
 > <sub> racists/xenophobes, ableists, sanists, ageists. <sub> <br>
-
+>
 > <sub> sexists, misogynists, anti equality, anti feminism.<sub> <br>
-
+>
+> > <sub> adult x minor, parent x child, sibling x sibling. <sub>
+>
 > <sub> art stealers, ai artists <sub>
-
+>
 > <sub> text <sub>
-
-> <sub> dni caleb244 dick riders, e kittens or whtevr <sub>
 
 <br>
 </details> 
