@@ -310,7 +310,7 @@ ${{\color{#C04C21}\tiny{\textsf{dni caleb244 dick riders, e kittens or whtevr}}}
 
 ${{\color{#C04C21}\tiny{\textsf{do not call me sexy or hot, its really weird to hear from a random person or new friend. its fine to use to use those on me if you are close but if i say stop, then stop bud.}}}}$ <br>
 
-${{\color{#C04C21}\tiny{\textsf{if i have a cosplay you yume with, do not treat me as your f/o, i am a real person behind the screen.}}}}$ <br>
+${{\color{#C04C21}\tiny{\textsf{if i cosplay a char you yume with, do not treat me as your f/o, please know i am taken and a real person behind the screen.}}}}$ <br>
 
 ${{\color{#C04C21}\tiny{\textsf{do not force your religion up my throat, sharing info about it is fine.}}}}$ <br>
 
