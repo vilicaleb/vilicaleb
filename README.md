@@ -306,11 +306,11 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <
 <p align="left">
 
 > <sub> transphobes, homophobes, queerphobes, anti mogai<br>
-> transmeds, harmful > <sub> misogynists. <sub> <br>
+> transmeds, harmful transid <sub> <br>
 
-> <sub> racists/xenophobes, ableists, sexists, ageists. <sub> <br>
+> <sub> racists/xenophobes, ableists, sanists, ageists. <sub> <br>
 
-> <sub> misogynists. <sub> <br>
+> <sub> sexists, misogynists, anti equality, anti feminism.<sub> <br>
 
 > <sub> art stealers, ai artists <sub>
 
