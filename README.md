@@ -79,9 +79,7 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwec
 <br><br>
 
 <!-- before you interact-->
-<p align="left">
-${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$ 
-<div align="left"> <details> 
+<div align="center"> <details> 
 <summary><picture><img width="150" height="100" alt="image" src="https://github.com/user-attachments/assets/63a22227-a914-4e98-871b-9d176d938ae4" /></picture> ${{\color{#C04C21}\huge{\textsf{ 𓎢𓎠𓎟𓎠𓎡 𝘽𝙔𝙄}}}}$</summary>
 <p align="left">
 <br>
@@ -107,7 +105,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <br><br>
 
 <!-- about me -->
-<div align="right"> <details>
+<div align="center"> <details>
 <summary>${{\color{#C04C21}\huge{\textsf{ 𝙄𝙉𝙁𝙊 𓎢𓎠𓎟𓎠𓎡 }}}}$<picture><img width="150" height="100" alt="image" src="https://github.com/user-attachments/assets/3df88dfb-7597-4698-a74e-8c399dc6b600" /></picture> </summary>
 <br>
 
@@ -300,7 +298,7 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <
 <br><br>
 
 <!-- dni list -->
-<div align="left"> <details>
+<div align="center"> <details>
 <summary> ${{\color{#C04C21}\huge{\textsf{ 𝘿𝙉𝙄 𓎢𓎠𓎟𓎠𓎡 }}}}$ <picture><img width="150" height="100" alt="image" src="https://github.com/user-attachments/assets/08d84659-df86-4a7c-a829-5d1ed1ee014a" />
 </picture> </summary>
 <br>
