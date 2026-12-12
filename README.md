@@ -277,8 +277,8 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 
 <!-- boundaries -->
 <div align="center"> <details>
-<summary>${{\color{#C04C21}\huge{\textsf{ 𓎢𓎠𓎟𓎠𓎡 𝘽𝙊𝙐𝙉𝘿𝘼𝙍𝙄𝙀𝙎 }}}}$<picture><img width="150" height="100" alt="image" src="https://github.com/user-attachments/assets/65ace071-b50c-4bf4-912a-e47d9b7b9200" />
-</picture> </summary>
+<summary> <picture><img width="150" height="100" alt="image" src="https://github.com/user-attachments/assets/65ace071-b50c-4bf4-912a-e47d9b7b9200" />
+</picture> ${{\color{#C04C21}\huge{\textsf{ 𓎢𓎠𓎟𓎠𓎡 𝘽𝙊𝙐𝙉𝘿𝘼𝙍𝙄𝙀𝙎 }}}}$ </summary>
 <br>
 
 ${{\color{#C04C21}\tiny{\textsf{do not call me sexy or hot, its really weird to hear from a random person or new friend. its fine to use to use those on me if you are close but if i say stop, then stop bud.}}}}$ <br>
