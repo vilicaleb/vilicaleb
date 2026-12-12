@@ -109,7 +109,7 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <div align="center">
 <table> 
 <tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀⠀෭෭⠀i love you sooomuch isa⠀⠀▬▭⠀}}}}$</td>
+<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀𓈈๑𓈒 ꮚ݁⠀⠀i love you sooomuch isa⠀⠀⿻⠀}}}}$</td>
 </tr>
 </table>
 </div>
