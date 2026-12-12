@@ -42,7 +42,7 @@ ${{\color{#C04C21}\normalsize{\textsf{extremely loves mm12.}}}}$ <br>
 <br>
 
 <p align="center">
-${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwecare𓈒 ◌˚⠀⠀⌣⌣⠀⠀⠀⿻ }}}}$ <br>
+${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwecare𓈒 ◌˚⠀⠀⿻ }}}}$ <br>
 
 <br>
 
