@@ -106,31 +106,6 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 
 <br><br>
 
-<div align="center">
-<table> 
-<tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀𓈈๑𓈒 ꮚ݁⠀⠀i love you sooomuch isa⠀⠀⿻⠀}}}}$</td>
-</tr>
-</table>
-</div>
-
-<br><br>
-
-<p align="center">
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/f17398e2-fbe1-4074-a61f-689dd3671e81" />
-
-<br><br>
-
-<div align="center">
-<table> 
-<tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{෭෭⠀⠀tetsttddt⠀⠀▬▭⠀}}}}$</td>
-</tr>
-</table>
-</div>
-
-<br><br>
-
 <!-- about me -->
 <div align="right"> <details>
 <summary>${{\color{#C04C21}\huge{\textsf{ 𝙄𝙉𝙁𝙊 𓎢𓎠𓎟𓎠𓎡 }}}}$<picture><img width="150" height="100" alt="image" src="https://github.com/user-attachments/assets/3df88dfb-7597-4698-a74e-8c399dc6b600" /></picture> </summary>
@@ -275,32 +250,32 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 
 <br><br>
 
-<!-- dni list -->
-<div align="left"> <details>
-<summary><picture><img width="150" height="100" alt="image" src="https://github.com/user-attachments/assets/08d84659-df86-4a7c-a829-5d1ed1ee014a" />
-</picture>${{\color{#C04C21}\huge{\textsf{ 𓎢𓎠𓎟𓎠𓎡 𝘿𝙉𝙄}}}}$</summary>
-<br>
-
-<p align="left">
-
-> <sub> transphobes, homophobes, queerphobes. <br>
-> transmeds, harmful transid. <sub> <br>
-
-> <sub> racists/xenophobes, ableists, sexists, ageists. <sub> <br>
-
-> <sub> art stealers, ai artists <sub>
-
-> <sub> text <sub>
-
-> <sub> dni caleb244 dick riders, e kittens or whtevr <sub>
-
-<br>
-</details> 
-<!-- dni list -->
+<div align="center">
+<table> 
+<tr>
+<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀𓈈๑𓈒 ꮚ݁⠀⠀i love you sooomuch isa⠀⠀⿻⠀}}}}$</td>
+</tr>
+</table>
+</div>
 
 <br><br>
 
-<!-- about me -->
+<p align="center">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f17398e2-fbe1-4074-a61f-689dd3671e81" />
+
+<br><br>
+
+<div align="center">
+<table> 
+<tr>
+<td>${{\color{#C04C21}\normalsize{\textsf{෭෭⠀⠀tetsttddt⠀⠀▬▭⠀}}}}$</td>
+</tr>
+</table>
+</div>
+
+<br><br>
+
+<!-- boundaries -->
 <div align="center"> <details>
 <summary>${{\color{#C04C21}\huge{\textsf{ 𓎢𓎠𓎟𓎠𓎡 𝘽𝙊𝙐𝙉𝘿𝘼𝙍𝙄𝙀𝙎 }}}}$<picture><img width="150" height="100" alt="image" src="https://github.com/user-attachments/assets/65ace071-b50c-4bf4-912a-e47d9b7b9200" />
 </picture> </summary>
@@ -321,6 +296,31 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <
 <br>
 </details>
 <!-- boundaries -->
+
+<br><br>
+
+<!-- dni list -->
+<div align="left"> <details>
+<summary><picture><img width="150" height="100" alt="image" src="https://github.com/user-attachments/assets/08d84659-df86-4a7c-a829-5d1ed1ee014a" />
+</picture>${{\color{#C04C21}\huge{\textsf{ 𝘿𝙉𝙄 𓎢𓎠𓎟𓎠𓎡 }}}}$</summary>
+<br>
+
+<p align="left">
+
+> <sub> transphobes, homophobes, queerphobes. <br>
+> transmeds, harmful transid. <sub> <br>
+
+> <sub> racists/xenophobes, ableists, sexists, ageists. <sub> <br>
+
+> <sub> art stealers, ai artists <sub>
+
+> <sub> text <sub>
+
+> <sub> dni caleb244 dick riders, e kittens or whtevr <sub>
+
+<br>
+</details> 
+<!-- dni list -->
 
 <br><br>
 
