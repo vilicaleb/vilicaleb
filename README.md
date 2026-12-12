@@ -86,8 +86,6 @@ ${{\color{#C04C21}\tiny{\textsf{art from my friend pomero on tt/pin}}}}$
 <p align="left">
 <br>
 
-> <sub> english speaker. <sub>
-
 > <sub> i can be really kind or playfully mean depending on my first impression of you. i tend to be more welcoming towards people i immediately get along with, though i might come across as distant, blunt or somewhat unfriendly towards people i have not warmed up to yet. <sub>
 
 > <sub> i do not really show excitement in text, do not mistake my lack of enthusiasm for disinterest. i enjoy talking to you even if my replies seem dry, short or uninterested. i have a hard time expressing excitement through texts sorry. <sub>
