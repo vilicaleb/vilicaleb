@@ -46,6 +46,16 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwec
 
 <br>
 
+<div align="center">
+<table> 
+<tr>
+<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀𓎢𓎟𓎡⠀⠀passive⠀aggressive 𓈒ֺ𓇮𝄄ֺ̫݂݄͜͜ ᣟׁ݂݂໑𓈒ᩚ⠀𓈒ֵ⠀⠀}}}}$</td>
+</tr>
+</table>
+</div>
+
+<br>
+
 <div align="center"> <details>
 <summary>${{\color{#C04C21}\normalsize{\textsf{⠀⠀𓏏𓏏⠀⠀⠀⠀⠀𝒻ყ𝒾⠀⠀ `⠀⠀⠀⠀✚⠀⠀}}}}$</summary> 
 <br>
