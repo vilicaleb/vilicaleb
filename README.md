@@ -84,24 +84,15 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwec
 <p align="left">
 <br>
 
-> <sub> i can be really kind or playfully mean depending on my first impression of you. <br>
-> i tend to be more mean towards people i immediately get along with, <br>
-> though i might come across as kind, friendly, ect. towards people i have not warmed up to yet. <sub> <br>
+> <sub> i can be really kind or playfully mean depending on my first impression of you. i tend to be more mean towards people i immediately get along with, though i might come across as kind, friendly, ect. towards people i have not warmed up to yet. <sub> <br>
 
-> <sub> i do not really show excitement in text, <br>
-> please do not mistake my lack of enthusiasm for disinterest. <br>
-> i enjoy talking to you even if my replies seem dry, short or uninterested. <br>
-> i have a hard time expressing excitement through texts sorry. <sub> <br>
+> <sub> i dont really show excitement in text most of the time, please do not mistake my lack of enthusiasm for disinterest. i enjoy talking to you even if my replies seem dry, short or uninterested. its just i have a hard time expressing excitement through texts, though i will try my best to be energetic in texts if you find it imitating or other than that. <br>
 
-> <sub> i am not a tsundere, yandere, or dere whatever, <br>
-> i gen have no clue what makes YOU think how i act like one. <br>
-> stop assigning me random character tropes or i will fucking obliterate you jerk /hj <sub> <br>
+> <sub> im not a tsundere, yandere, or dere whatever, i gen have no clue what makes you think how i act like one. stop assigning me randommm character tropes or i will fucking obliterate you jerk /hj <sub> <br>
 
-> <sub> if you use typing quirks, im completely fine with it. <br>
-> though i may not understand certain words or expressions, <br>
-> so i sometimes ask you to translate or explain what you mean. <sub> <br>
+> <sub> if you use typing quirks, im completely fine with it. though i may not understand certain words or expressions, so i sometimes ask you to translate or explain what you mean. <sub> <br>
 
-> <sub> i dont really make sexual jokes, it is not really my thing most of the time. though i would if you dont mind and im comfortable enough to do so. <sub> <br>
+> <sub> i dont really make sexual jokes, it is not my thing most of the time. though i would if you are fine with it and im comfortable enough to do so. <sub> <br>
 
 <br>
 </details>
