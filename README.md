@@ -262,7 +262,7 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 <div align="center">
 <table> 
 <tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{෭෭⠀⠀tetsttddt⠀⠀▬▭⠀}}}}$</td>
+<td>${{\color{#C04C21}\normalsize{\textsf{෭෭⠀⠀vilicaleb vilicaleb vilicaleb⠀⠀▬▭⠀}}}}$</td>
 </tr>
 </table>
 </div>
