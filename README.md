@@ -101,11 +101,7 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwec
 > though i may not understand certain words or expressions, <br>
 > so i sometimes ask you to translate or explain what you mean. <sub> <br>
 
-> <sub> i sometimes like cuddling close, however. <br>
-> please let me know if you are uncomfortable with me sitting too near. <sub> <br>
-
-> <sub> i do not always make sexual jokes, <br>
-> it is not really my thing most of the time though i would if im comfortable enough to do so. <sub> <br>
+> <sub> i dont really make sexual jokes, it is not really my thing most of the time. though i would if you dont mind and im comfortable enough to do so. <sub> <br>
 
 <br>
 </details>
