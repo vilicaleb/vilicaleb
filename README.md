@@ -9,7 +9,7 @@
 <br>
 </details>
 <p align="center">
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/42fdf66c-9bdb-46f5-81e1-3fa521ef78bb" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/42fdf66c-9bdb-46f5-81e1-3fa521ef78bb" />
 
 <p align="center">
 ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀v͟ꚤlʝ𝚌⍺ᩘlᥱb⠀⠀𓎢𓎠𓎡⠀⠀}}}}$ <br>
@@ -69,12 +69,12 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwec
 
 <br><br>
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/e69aef95-c853-4ee3-ab56-5836aacc68ec" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/e69aef95-c853-4ee3-ab56-5836aacc68ec" />
 
 <br><br>
 
 <p align="center">
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/e899fded-cedf-4b40-8b2e-bd6ae7489b53" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/e899fded-cedf-4b40-8b2e-bd6ae7489b53" />
 
 <br><br>
 
@@ -255,7 +255,7 @@ ${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 <br><br>
 
 <p align="center">
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/f17398e2-fbe1-4074-a61f-689dd3671e81" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/f17398e2-fbe1-4074-a61f-689dd3671e81" />
 
 <br><br>
 
@@ -321,11 +321,11 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <
 <br><br>
 
 <p align="center">
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/e899fded-cedf-4b40-8b2e-bd6ae7489b53" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/e899fded-cedf-4b40-8b2e-bd6ae7489b53" />
 
 <br><br>
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/c73727bf-9dd1-4bd4-af67-819ebee130ed" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/c73727bf-9dd1-4bd4-af67-819ebee130ed" />
 
 <br><br>
 
@@ -376,4 +376,4 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <
 
 <br><br>
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2c6623ca-43a3-4f92-af03-148a2449c931" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/2c6623ca-43a3-4f92-af03-148a2449c931" />
