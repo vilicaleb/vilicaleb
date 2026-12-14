@@ -119,9 +119,16 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwec
 <summary>${{\color{#C04C21}\normalsize{\textsf{psychological, ect.}}}}$</summary>
 <br>
 
-> <sub> maladaptive perfectionism, emotional dysregulation, social hypervigilance, rapid mood swings, overthinker, text, text, text, text, text, text, text, text. <sub>
+> <sub> maladaptive perfectionism <br>
+> overthinker <br>
+> imposter syndrome <sub> <br>
 
-> <sub> judee has experienced three traumas. <sub>
+> <sub> emotional dysregulation <br>
+> rapid mood swings <sub> <br>
+
+> <sub> social hypervigilance <sub> <br>
+
+> <sub> judee experienced three traumas. <sub>
 
 
 ${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <br>
