@@ -69,12 +69,13 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwec
 
 <br><br>
 
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/e69aef95-c853-4ee3-ab56-5836aacc68ec" />
+<p align="center">
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/e899fded-cedf-4b40-8b2e-bd6ae7489b53" />
 
 <br><br>
 
 <p align="center">
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/e899fded-cedf-4b40-8b2e-bd6ae7489b53" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/e69aef95-c853-4ee3-ab56-5836aacc68ec" />
 
 <br><br>
 
@@ -118,23 +119,13 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwec
 <summary>${{\color{#C04C21}\normalsize{\textsf{psychological, ect.}}}}$</summary>
 <br>
 
-${{\color{#C04C21}\normalsize{\textsf{maladaptive perfectionism}}}}$ <br>
+> <sub> maladaptive perfectionism, emotional dysregulation, social hypervigilance, rapid mood swings, overthinker, text, text, text, text, text, text, text, text. <sub>
 
-${{\color{#C04C21}\normalsize{\textsf{emotional dysregulation}}}}$ <br>
+> <sub> judee has experienced three traumas. <sub>
 
-${{\color{#C04C21}\normalsize{\textsf{social hypervigilance}}}}$ <br>
-
-${{\color{#C04C21}\normalsize{\textsf{rapid mood swing}}}}$ <br>
-
-${{\color{#C04C21}\normalsize{\textsf{emotional shifts}}}}$ <br>
-
-${{\color{#C04C21}\normalsize{\textsf{overthinker}}}}$ <br>
-
-<hr>
 
 ${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <br>
 
-${{\color{#C04C21}\tiny{\textsf{2-3 traumas}}}}$ <br>
 
 <br>
 </details>
