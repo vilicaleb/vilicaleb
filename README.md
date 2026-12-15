@@ -42,7 +42,7 @@ ${{\color{#C04C21}\normalsize{\textsf{are244 is canon. (i made this)}}}}$ <br>
 <br>
 
 <p align="center">
-${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwecau & begwi𓈒 ◌˚⠀⠀⿻ }}}}$ <br>
+${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwecau and begwi𓈒 ◌˚⠀⠀⿻ }}}}$ <br>
 
 <br>
 
