@@ -293,13 +293,13 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <
 >
 > <sub> racists/xenophobes, ableists, sanists, ageists. <sub> <br>
 >
-> <sub> sexists, misogynists, anti equality, anti feminism.<sub> <br>
+> <sub> sexists, misogynists, anti equality.<sub> <br>
 >
 > <sub> adult x minor, parent x child, sibling x sibling. <sub>
 >
 > <sub> art stealers, ai artists <sub>
 >
-> <sub> text <sub>
+> <sub> if i find out if you are one of these, i will block you sorry. <sub>
 
 <br>
 </details> 
