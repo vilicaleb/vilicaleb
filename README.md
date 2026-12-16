@@ -8,8 +8,11 @@
 
 <br>
 </details>
+
 <p align="center">
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/42fdf66c-9bdb-46f5-81e1-3fa521ef78bb" />
+
+<br><br>
 
 > <p align="center">
 > ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀v͟ꚤlʝ𝚌⍺ᩘlᥱb⠀⠀𓎢𓎠𓎡⠀⠀}}}}$ <br>
@@ -61,6 +64,8 @@
 > <br>
 >
 > <sub> cadenlyscott everywhere i think. <sub> <br>
+>
+> <sub> all of this shit was made by me X-D
 >
 > <sub> follow me and i follow back on my alt. <sub> <br>
 >
