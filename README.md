@@ -179,54 +179,23 @@ ${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <
 <br>
 
 > <sub> music artists <sub>
-
+>
 > <sub>⠀⠀djsb,⠀⠀maneskin,⠀⠀six dior,⠀⠀russelbuck,⠀⠀joost,⠀⠀ali, <br>
 > him,⠀⠀s3rl,⠀⠀hoobastank,⠀⠀joost,⠀⠀justin timberlake,⠀<sub> <br>
 > <sub><sub> order of likeness </sub><sub> <br>
 
-> <sub> title <sub>
-
-> <sub>⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀<sub> <br>
-> <sub><sub> order of likeness </sub><sub> <br>
-
-> <sub> title <sub>
-
-> <sub>⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀<sub> <br>
-> <sub><sub> order of likeness </sub><sub> <br>
+> <sub> fandoms <sub>
+>
+> <sub>⠀⠀mm12,⠀⠀roblox related,⠀⠀<sub> <br>
 
 > <sub> title <sub>
-
-> <sub>⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀<sub> <br>
-> <sub><sub> order of likeness </sub><sub> <br>
-
-> <sub> title <sub>
-
+>
 > <sub>⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀<sub> <br>
 > <sub><sub> order of likeness </sub><sub> <br>
 
 <br>
 </details>
 <!-- interests -->
-
-<br>
-
-<!-- text -->
-<div align="center"> 
-<details>
-<summary>${{\color{#C04C21}\normalsize{\textsf{social info}}}}$</summary>
-<br>
-
-> <sub> innn my way i use dniucf as in do not interact unless comfy/close friend <sub>
-
-> <sub> those who are included in myy comfy list: <sub>
-
-> <sub> noli/icarus, william, nathan, are17, jason, nick, wiv, <sub>
-
-> <sub> vin, valen, more later… <sub>
-
-<br>
-</details>
-<!-- text -->
 
 <br>
 
