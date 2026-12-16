@@ -62,7 +62,9 @@
 >
 > <sub> cadenlyscott everywhere i think. <sub> <br>
 >
-> <sub> follow me and ill follow back on my alt. <sub> <br>
+> <sub> follow me and i follow back on my alt. <sub> <br>
+>
+> <sub> i only follow my friends in my main. <sub> <br>
 >
 > <br>
 > </details>
