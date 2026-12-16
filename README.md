@@ -114,35 +114,13 @@
 
 > <sub> extrovert, neutral evil, melancholic-choleric, lvfe. <sub>
 
-
-<div align="center"> <details>
-<summary>${{\color{#C04C21}\normalsize{\textsf{psychological, ect.}}}}$</summary>
-<br>
-
-> <sub> maladaptive perfectionism <br>
-> overthinker <br>
-> imposter syndrome <sub> <br>
-
-> <sub> emotional dysregulation <br>
-> rapid mood swings <sub> <br>
-
-> <sub> social hypervigilance <sub> <br>
-
-> <sub> judee experienced three traumas. <sub>
-
-
-${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <br>
-
-
-<br>
-</details>
 <br>
 </details>
 <!-- personality -->
 
 <div align="center">
 
-<br>
+<br><br>
 
 > <sub> for now im living in phil (temporary) so timezone is utc8+. <sub>
 
@@ -156,6 +134,30 @@ ${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <
 > <sub> i identify as otherhearted; im a fictionhearted individual. <br>
 > hearttypes: caleb244, ellernate <sub> <br>
 > <sub><sub> from highest to lowest affinity </sub><sub> <br>
+
+<br>
+
+<div align="center"> <details>
+<summary>${{\color{#C04C21}\normalsize{\textsf{psychological / behavioral traits.}}}}$</summary>
+<br>
+
+> <sub> maladaptive perfectionism <br>
+> overthinker <br>
+> imposter syndrome <sub> <br>
+
+> <sub> emotional dysregulation <br>
+> rapid mood swings <sub> <br>
+
+> <sub> social hypervigilance <sub> <br>
+
+> <sub> judee experienced three traumas. <sub>
+
+> <sub> suspecting ocpd and depression. <sub>
+
+<br>
+</details>
+
+<br>
 
 > <sub> he/soul/corpse/prince/blood <sub> <br>
 
