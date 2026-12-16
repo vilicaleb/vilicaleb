@@ -265,7 +265,7 @@
 </picture> ${{\color{#C04C21}\huge{\textsf{ 𓎢𓎠𓎟𓎠𓎡 𝘽𝙊𝙐𝙉𝘿𝙎 }}}}$ </summary>
 <br>
 
-> <sub> do not call me sexy or hot, its really weird and disgusting for me to hear a stranger or someone im not close with. its fine to use to use those on me if you are close. but thise does not mean i comfortable with this compliment often, if i say stop, then stop. <br>
+> <sub> do not call me sexy or hot, its really weird and disgusting for me to hear a stranger or someone im not close with. its fine to use to use those on me if you are close. but this does not mean i comfortable with this compliment often, if i say stop, then stop. <br>
 
 > <sub> if i cosplay a char you yume with, do not treat me as your f/o, plus i am taken and a real person behind the screen. <br>
 
