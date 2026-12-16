@@ -299,7 +299,7 @@ ${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <
 >
 > <sub> art stealers, ai artists <sub>
 >
-> <sub> if i find out if you are one of these, i will block you sorry. <sub>
+> <sub> if i fucking find out you are one of these, i will block you. i do not care if youre a friend of mine, these are things i refuse to associate myself with. i do not feel obligated to maintain contact with people who are in my dnis <sub>
 
 <br>
 </details> 
