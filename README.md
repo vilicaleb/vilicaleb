@@ -161,18 +161,14 @@ ${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <
 
 > <sub> i prefer he or soul. <sub> <br>
 
-<div align="center"> 
-<details>
-<summary> <sub> how does xenopronouns work?: <sub> </summary>
-<br>
-<sub> subject: soul is going to the store. (instead of "he is going" or "they are going") <br>
-object: i am going to walk with soul. (instead of "with him" or "with them") <br>
-possessive adjective: that is souls jacket. (instead of "his jacket" or "their jacket") <br>
-possessive pronoun: that book is souls. (instead of "his" or "theirs") <br>
-reflexive: soul made soulself a sandwich. (instead of "himself" or "themselves") <sub> <br>
-</details>
-
-</div>
+> <div align="center"> <details>
+> <summary> <sub> how does xenopronouns work?: <sub> </summary>
+> <sub> subject: soul is going to the store. (instead of "he is going" or "they are going") <br>
+> object: i am going to walk with soul. (instead of "with him" or "with them") <br>
+> possessive adjective: that is souls jacket. (instead of "his jacket" or "their jacket") <br>
+> possessive pronoun: that book is souls. (instead of "his" or "theirs") <br>
+> reflexive: soul made soulself a sandwich. (instead of "himself" or "themselves") <sub> <br>
+> </details> </div>
 
 <br><br>
 
