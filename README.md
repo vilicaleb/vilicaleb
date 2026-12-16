@@ -144,7 +144,7 @@ ${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <
 
 <br>
 
-> <sub> for now my timezone is utc8+. <sub>
+> <sub> for now im living in phil (temporary) so timezone is utc8+. <sub>
 
 > <sub> speaks english only, in progress of learning spanish. <sub>
 
