@@ -152,6 +152,10 @@ ${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <
 
 > <sub>⠀⠀scott⠀⠀jude⠀⠀caden⠀⠀caleb⠀⠀leo⠀⠀auzzie⠀⠀<sub>
 
+> <sub> i identify as otherhearted; im a fictionhearted individual. <br>
+> 
+> hearttypes: caleb244, ellernate <sub> <br>
+> <sub><sub> from highest to lowest affinity </sub><sub> <br>
 
 > <sub> he/soul/corpse/prince/blood <sub> <br>
 
