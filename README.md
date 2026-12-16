@@ -178,11 +178,31 @@ ${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <
 <summary>${{\color{#C04C21}\normalsize{\textsf{interests}}}}$</summary>
 <br>
 
-> <sub> maynadness2012 <sub>
+> <sub> music artists <sub>
 
-> <sub> roblox related stuff <sub>
+> <sub>⠀⠀djsb,⠀⠀maneskin,⠀⠀six dior,⠀⠀russelbuck,⠀⠀joost,⠀⠀ali, <br>
+> <sub>⠀⠀him,⠀⠀s3rl,=,⠀⠀hoobastank,⠀⠀joost,⠀⠀justin timberlake,⠀<sub> <br>
+> <sub><sub> order of likeness </sub><sub> <br>
 
-> <sub> black clover <sub>
+> <sub> title <sub>
+
+> <sub>⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀<sub> <br>
+> <sub><sub> order of likeness </sub><sub> <br>
+
+> <sub> title <sub>
+
+> <sub>⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀<sub> <br>
+> <sub><sub> order of likeness </sub><sub> <br>
+
+> <sub> title <sub>
+
+> <sub>⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀<sub> <br>
+> <sub><sub> order of likeness </sub><sub> <br>
+
+> <sub> title <sub>
+
+> <sub>⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀text,⠀⠀<sub> <br>
+> <sub><sub> order of likeness </sub><sub> <br>
 
 <br>
 </details>
