@@ -180,7 +180,7 @@ ${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <
 
 > <sub> music artists <sub>
 >
-> <sub>⠀⠀djsb,⠀⠀maneskin,⠀⠀six dior,⠀⠀russelbuck,⠀⠀joost,⠀⠀ali, <br>
+> <sub>⠀⠀djsb,⠀⠀soad,⠀⠀maneskin,⠀⠀six dior,⠀⠀russelbuck,⠀⠀joost,⠀⠀ali, <br>
 > him,⠀⠀s3rl,⠀⠀hoobastank,⠀⠀joost,⠀⠀justin timberlake,⠀<sub> <br>
 > <sub><sub> order of likeness </sub><sub> <br>
 
