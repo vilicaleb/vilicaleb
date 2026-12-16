@@ -150,7 +150,8 @@ ${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <
 
 > <sub> virgo ┆ september twelfth. <sub>
 
-> <sub>⠀⠀scott⠀⠀jude⠀⠀caden⠀⠀caleb⠀⠀leo⠀⠀auzzie⠀⠀<sub>
+> <sub>⠀⠀jude,⠀⠀scott,⠀⠀caden,⠀⠀caleb,⠀⠀leo,⠀⠀auzzie,⠀⠀<sub> <br>
+> <sub><sub> order of likeness </sub><sub> <br>
 
 > <sub> i identify as otherhearted; im a fictionhearted individual. <br>
 > hearttypes: caleb244, ellernate <sub> <br>
