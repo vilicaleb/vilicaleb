@@ -265,17 +265,13 @@
 </picture> ${{\color{#C04C21}\huge{\textsf{ 𓎢𓎠𓎟𓎠𓎡 𝘽𝙊𝙐𝙉𝘿𝙎 }}}}$ </summary>
 <br>
 
-${{\color{#C04C21}\tiny{\textsf{do not call me sexy or hot, its really weird to hear from a random person or new friend. its fine to use to use those on me if you are close but if i say stop, then stop bud.}}}}$ <br>
+> <sub> do not call me sexy or hot, its really weird and disgusting for me to hear a stranger or someone im not close with. its fine to use to use those on me if you are close. but thise does not mean i comfortable with this compliment often, if i say stop, then stop. <br>
 
-${{\color{#C04C21}\tiny{\textsf{if i cosplay a char you yume with, do not treat me as your f/o, please know i am taken and a real person behind the screen.}}}}$ <br>
+> <sub> if i cosplay a char you yume with, do not treat me as your f/o, plus i am taken and a real person behind the screen. <br>
 
-${{\color{#C04C21}\tiny{\textsf{do not force your religion up my throat, sharing info about it is fine.}}}}$ <br>
+> <sub> do not force your religion up my throat, sharing info about it is fine. <br>
 
-${{\color{#C04C21}\tiny{\textsf{do not make sexual jokes unless youre a friend and know when to stop.}}}}$ <br>
-
-${{\color{#C04C21}\tiny{\textsf{do not flirt with me at ALL unless youre my partner.}}}}$ <br>
-
-${{\color{#C04C21}\tiny{\textsf{do not call me “dear” it triggers me.}}}}$ <br>
+> <sub> do not make sexual jokes unless youre a friend and know when to stop. <br>
 
 <br>
 </details>
