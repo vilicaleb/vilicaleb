@@ -14,6 +14,11 @@
 
 <br><br>
 
+<p align="center">
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/e899fded-cedf-4b40-8b2e-bd6ae7489b53" />
+
+<br><br>
+
 > <p align="center">
 > ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀v͟ꚤlʝ𝚌⍺ᩘlᥱb⠀⠀𓎢𓎠𓎡⠀⠀}}}}$ <br>
  
@@ -311,11 +316,6 @@
 <br>
 </details> 
 <!-- dni list -->
-
-<br><br>
-
-<p align="center">
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/e899fded-cedf-4b40-8b2e-bd6ae7489b53" />
 
 <br><br>
 
