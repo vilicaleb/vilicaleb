@@ -153,7 +153,6 @@ ${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <
 > <sub>⠀⠀scott⠀⠀jude⠀⠀caden⠀⠀caleb⠀⠀leo⠀⠀auzzie⠀⠀<sub>
 
 > <sub> i identify as otherhearted; im a fictionhearted individual. <br>
-> 
 > hearttypes: caleb244, ellernate <sub> <br>
 > <sub><sub> from highest to lowest affinity </sub><sub> <br>
 
@@ -165,11 +164,11 @@ ${{\color{#C04C21}\normalsize{\textsf{suspected depression, ocpd and dpd.}}}}$ <
 <details>
 <summary> <sub> how does xenopronouns work?: <sub> </summary>
 <br>
-<sub><sub> subject: soul is going to the store. (instead of "he is going" or "they are going") </sub><sub> <br>
-<sub> object: i am going to walk with soul. (instead of "with him" or "with them") <sub> <br>
-<sub> possessive adjective: that is souls jacket. (instead of "his jacket" or "their jacket") <sub> <br>
-<sub> possessive pronoun: that book is souls. (instead of "his" or "theirs") <sub> <br>
-<sub> reflexive: soul made soulself a sandwich. (instead of "himself" or "themselves") <sub> <br>
+<sub> subject: soul is going to the store. (instead of "he is going" or "they are going") <br>
+object: i am going to walk with soul. (instead of "with him" or "with them") <br>
+possessive adjective: that is souls jacket. (instead of "his jacket" or "their jacket") <br>
+possessive pronoun: that book is souls. (instead of "his" or "theirs") <br>
+reflexive: soul made soulself a sandwich. (instead of "himself" or "themselves") <sub> <br>
 </details>
 
 </div>
