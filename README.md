@@ -34,7 +34,7 @@ ${{\color{#C04C21}\normalsize{\textsf{are244 is canon. (i made this)}}}}$ <br>
 <div align="center">
 <table> 
 <tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀ ִ۫། ྀི⃨݄༷ׅ͡ ‎݃꒰❤︎݄࣫ 𓏺𝄄𓈒ᩚ݃ᩙ⠀⠀gay⠀⠀asexual⠀⠀}}}}$</td>
+<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀ ִ۫། ྀི⃨݄༷ׅ͡꒰❤︎݄࣫ 𓏺𝄄𓈒ᩚ݃ᩙ⠀⠀gay⠀⠀asexual⠀⠀}}}}$</td>
 </tr>
 </table>
 </div>
