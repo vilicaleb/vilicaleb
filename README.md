@@ -57,7 +57,7 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwec
 <br>
 
 <div align="center"> <details>
-<summary>${{\color{#C04C21}\normalsize{\textsf{⠀⠀𓏏𓏏⠀⠀⠀⠀⠀𝒻ყ𝒾⠀⠀ `⠀⠀⠀⠀✚⠀⠀}}}}$</summary> 
+<summary>${{\color{#C04C21}\Huge{\textsf{⠀⠀𓏏𓏏⠀⠀⠀⠀⠀𝒻ყ𝒾⠀⠀ `⠀⠀⠀⠀✚⠀⠀}}}}$</summary> 
 <br>
 
 > <sub> cadenlyscott everywhere i think. <sub> <br>
