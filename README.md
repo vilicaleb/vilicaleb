@@ -11,8 +11,8 @@
 <p align="center">
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/42fdf66c-9bdb-46f5-81e1-3fa521ef78bb" />
 
-<p align="center">
-${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀v͟ꚤlʝ𝚌⍺ᩘlᥱb⠀⠀𓎢𓎠𓎡⠀⠀}}}}$ <br>
+> <p align="center">
+> ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀v͟ꚤlʝ𝚌⍺ᩘlᥱb⠀⠀𓎢𓎠𓎡⠀⠀}}}}$ <br>
  
 <br>
 
@@ -26,8 +26,8 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓎢𓎠𓎡⠀⠀v͟ꚤlʝ𝚌⍺ᩘlᥱb
 
 <br>
 
-<p align="center">
-${{\color{#C04C21}\normalsize{\textsf{are244 is canon. (i made this)}}}}$ <br>
+> <p align="center">
+> ${{\color{#C04C21}\normalsize{\textsf{are244 is canon. (i made this)}}}}$ <br>
 
 <br>
 
@@ -41,8 +41,8 @@ ${{\color{#C04C21}\normalsize{\textsf{are244 is canon. (i made this)}}}}$ <br>
 
 <br>
 
-<p align="center">
-${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwecau and begwi𓈒 ◌˚⠀⠀⿻ }}}}$ <br>
+> <p align="center">
+> ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwecau and begwi𓈒 ◌˚⠀⠀⿻ }}}}$ <br>
 
 <br>
 
@@ -56,16 +56,16 @@ ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwec
 
 <br>
 
-<div align="center"> <details>
-<summary>${{\color{#C04C21}\Huge{\textsf{⠀⠀𓏏𓏏⠀⠀⠀⠀⠀𝒻ყ𝒾⠀⠀ `⠀⠀⠀⠀✚⠀⠀}}}}$</summary> 
-<br>
-
+> <div align="center"> <details>
+> <summary>${{\color{#C04C21}\Huge{\textsf{⠀⠀𓏏𓏏⠀⠀⠀⠀⠀𝒻ყ𝒾⠀⠀ `⠀⠀⠀⠀✚⠀⠀}}}}$</summary> 
+> <br>
+>
 > <sub> cadenlyscott everywhere i think. <sub> <br>
-
+>
 > <sub> follow me and ill follow back on my alt. <sub> <br>
-
-<br>
-</details>
+>
+> <br>
+> </details>
 
 <br><br>
 
