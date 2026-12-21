@@ -27,7 +27,7 @@
 <div align="center">
 <table> 
 <tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀   ͜͝ໃ ͜͝ | ͜͝ | ̫̫݃ ⠀⠀⠀⠀scott⠀⠀jude⠀⠀caden⠀⠀4+ 𓈒ֺּׁྐ۪₍₋︨︡✿︩︪۫₋︧︠₎𓏺͚ ᩚִ۫⠀}}}}$</td>
+<td>${{\color{#C04C21}\normalsize{\textsf{⠀⠀   ͜͝ໃ ͜͝ | ͜͝ | ̫̫݃ ⠀⠀⠀⠀jude⠀⠀auzzie⠀⠀scott⠀⠀4+ 𓈒ֺּׁྐ۪₍₋︨︡✿︩︪۫₋︧︠₎𓏺͚ ᩚִ۫⠀}}}}$</td>
 </tr>
 </table>
 </div>
