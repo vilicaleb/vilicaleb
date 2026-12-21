@@ -35,7 +35,8 @@
 <br>
 
 > <p align="center">
-> ${{\color{#C04C21}\normalsize{\textsf{are244 is canon. (i made this)}}}}$ <br>
+${{\color{#C04C21}\normalsize{\textsf{
+social hypervigilance⠀⠀perfectionism, be aware.}}}}$ <br>
 
 <br>
 
