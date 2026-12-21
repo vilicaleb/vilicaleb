@@ -174,9 +174,11 @@
 
 <br>
 
-> <sub> he/soul/corpse/prince/blood <sub> <br>
-
-> <sub> i prefer he or soul. <sub> <br>
+> <sub> he/him (prefered but using my xenos/neos are appreciated!) <br>
+> soul/ghost/corpse/ <br>
+> patient/doc/sci/ aid/sick/IV <br>
+> <br>
+> i no longer go by prince, my ouji era has ended. <sub> <br>
 
 > <div align="center"> <details>
 > <summary> <sub> how does xenopronouns work?: <sub> </summary>
