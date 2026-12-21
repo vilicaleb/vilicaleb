@@ -37,7 +37,7 @@
 <br>
 
 > <p align="center">
-${{\color{#C04C21}\normalsize{\textsf{social hypervigilance⠀⠀perfectionism, be aware.}}}}$ <br>
+> ${{\color{#C04C21}\normalsize{\textsf{social hypervigilance⠀⠀perfectionism, be aware.}}}}$ <br>
 
 <br>
 
@@ -200,10 +200,6 @@ ${{\color{#C04C21}\normalsize{\textsf{social hypervigilance⠀⠀perfectionism, 
 > <sub>⠀⠀djsb,⠀⠀soad,⠀⠀maneskin,⠀⠀six dior,⠀⠀russelbuck,⠀⠀joost,⠀⠀ali, <br>
 > him,⠀⠀s3rl,⠀⠀hoobastank,⠀⠀joost,⠀⠀justin timberlake,⠀<sub> <br>
 > <sub><sub> order of likeness </sub><sub> <br>
-
-> <sub> fandoms <sub>
->
-> <sub>⠀⠀mm12,⠀⠀roblox related,⠀⠀<sub> <br>
 
 > <sub> title <sub>
 >
