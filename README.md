@@ -1,13 +1,15 @@
-<div align="left"> <details>
-<summary>${{\color{#C04C21}\tiny{\textsf{⠀⠀𓏏𓏏⠀⠀note}}}}$</summary> 
-<br>
-
+> <div align="center"> <details>
+> <summary>${{\color{#C04C21}\tiny{\textsf{note}}}}$</summary> 
+> <br>
+>
 > do not take inspo on my readme without my permission. <br>
 > best viewed on devices with big screens. <br>
 > works well on light and dark mode. <br>
+>
+> <br>
+> </details>
 
-<br>
-</details>
+<br><br>
 
 <p align="center">
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/42fdf66c-9bdb-46f5-81e1-3fa521ef78bb" />
@@ -308,11 +310,12 @@ social hypervigilance⠀⠀perfectionism, be aware.}}}}$ <br>
 >
 > <sub> sexists, misogynists, anti equality.<sub> <br>
 >
-> <sub> adult x minor, parent x child, sibling x sibling. (romantic or sexual) <sub>
+> <sub> if you like adult x minor, parent x child, sibling x sibling. (romantic or sexual) strictly dni. <sub>
 >
 > <sub> art stealers, ai artists <sub>
 >
-> <sub> if i fucking find out you are one of these, i will block you. i do not care if youre a friend of mine, these are things i refuse to associate myself with. i do not feel obligated to maintain contact with people who are in my dnis <sub>
+> <sub> if i fucking find out you are one of these, i will block you. no i do not care if youre a friend of mine, these are things i refuse to associate myself with.
+>  i do not feel obligated to maintain contact with people i refuse to interact with. <sub>
 
 <br>
 </details> 
@@ -372,3 +375,5 @@ social hypervigilance⠀⠀perfectionism, be aware.}}}}$ <br>
 <br><br>
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/2c6623ca-43a3-4f92-af03-148a2449c931" />
+
+<br><br>
