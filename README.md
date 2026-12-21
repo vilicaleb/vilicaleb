@@ -174,7 +174,7 @@
 
 <br>
 
-> <sub> he/him (prefered but using my xenos/neos are appreciated!) <br>
+> <sub> he/she/name (preferably he/him but using my xenos/neos are appreciated!) <br>
 > soul/ghost/corpse/ <br>
 > patient/doc/sci/ aid/sick/IV <br>
 > <br>
