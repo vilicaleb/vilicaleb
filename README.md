@@ -37,8 +37,7 @@
 <br>
 
 > <p align="center">
-${{\color{#C04C21}\normalsize{\textsf{
-social hypervigilance⠀⠀perfectionism, be aware.}}}}$ <br>
+${{\color{#C04C21}\normalsize{\textsf{social hypervigilance⠀⠀perfectionism, be aware.}}}}$ <br>
 
 <br>
 
