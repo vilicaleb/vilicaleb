@@ -152,6 +152,7 @@
 
 <br>
 
+<!-- pronouns -->
 <div align="center"> <details>
 <summary>${{\color{#C04C21}\normalsize{\textsf{psychological / behavioral traits.}}}}$</summary>
 <br>
@@ -171,17 +172,21 @@
 
 <br>
 </details>
+<!-- pronouns -->
 
+<br>
+
+<!-- pronouns -->
+<div align="center"> <details>
+<summary>${{\color{#C04C21}\normalsize{\textsf{pronouns}}}}$</summary>
 <br>
 
 > <sub> he/she/name (preferably he/him but using my xenos/neos are appreciated!) <br>
 > soul/ghost/corpse/ <br>
-> patient/doc/sci/ aid/sick/IV <br>
-> <br>
-> i no longer go by prince, my ouji era has ended. <sub> <br>
+> patient/doc/sci/ aid/sick/IV <sub> <br>
 
 > <div align="center"> <details>
-> <summary> <sub> how does xenopronouns work?: <sub> </summary>
+> <summary> <sub>⠀⠀⠀⠀⠀⠀how does xenopronouns work?: <sub> </summary>
 > <sub> subject: soul is going to the store. (instead of "he is going" or "they are going") <br>
 > object: i am going to walk with soul. (instead of "with him" or "with them") <br>
 > possessive adjective: that is souls jacket. (instead of "his jacket" or "their jacket") <br>
@@ -189,7 +194,12 @@
 > reflexive: soul made soulself a sandwich. (instead of "himself" or "themselves") <sub> <br>
 > </details> </div>
 
-<br><br>
+<br>
+</details>
+
+<!-- pronouns -->
+
+<br>
 
 <!-- interests -->
 <div align="center"> 
