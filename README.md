@@ -152,7 +152,7 @@
 
 <br>
 
-<!-- pronouns -->
+<!-- psychological / behavioral traits -->
 <div align="center"> <details>
 <summary>${{\color{#C04C21}\normalsize{\textsf{psychological / behavioral traits.}}}}$</summary>
 <br>
@@ -172,7 +172,7 @@
 
 <br>
 </details>
-<!-- pronouns -->
+<!-- psychological / behavioral traits -->
 
 <br>
 
@@ -196,7 +196,6 @@
 
 <br>
 </details>
-
 <!-- pronouns -->
 
 <br>
@@ -228,7 +227,7 @@
 
 <br>
 
-<!-- text -->
+<!-- extras -->
 <div align="center"> 
 <details>
 <summary>${{\color{#C04C21}\normalsize{\textsf{extras}}}}$</summary>
@@ -250,7 +249,7 @@
 
 <br>
 </details>
-<!-- text -->
+<!-- extras -->
 
 <br>
 
