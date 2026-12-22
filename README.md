@@ -209,8 +209,12 @@
 
 > <sub> music artists <sub>
 >
-> <sub>⠀⠀djsb,⠀⠀soad,⠀⠀maneskin,⠀⠀six dior,⠀⠀russelbuck,⠀⠀joost,⠀⠀ali, <br>
-> him,⠀⠀s3rl,⠀⠀hoobastank,⠀⠀joost,⠀⠀justin timberlake,⠀<sub> <br>
+> <sub>⠀⠀djsb,⠀⠀system of a down,⠀⠀<br>
+> maneskin,⠀⠀six dior,⠀⠀<br>
+> russelbuck,⠀⠀joost,⠀⠀<br>
+> ali, him,⠀⠀<br>
+> s3rl,⠀⠀hoobastank,⠀⠀<br>
+> joost,⠀⠀justin timberlake,⠀<sub> <br>
 > <sub><sub> order of likeness </sub><sub> <br>
 
 > <sub> title <sub>
