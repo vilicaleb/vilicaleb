@@ -376,13 +376,24 @@
 <br><br>
 
 <div align="center"> <details>
-<summary>${{\color{#C04C21}\tiny{\textsf{⠀⠀𓏏𓏏⠀⠀ ཻུ۪♡⠀⠀⠀𓂃⠀nominations⠀⠀◞  ﹕}}}}$</summary> 
+<summary>${{\color{#C04C21}\tiny{\textsf{⠀⠀🥮⠀⠀◞  ﹕}}}}$</summary> 
 <br>
 
-> [@pt-hall-of-fans](https://github.com/pt-hall-of-fans) - biggest fan of caleb244 <br>
+> [@pt-hall-of-fans](https://github.com/pt-hall-of-fans) - biggest fan of caleb244 . <br>
 > <br>
 > <img width="500" alt="image" src="https://github.com/user-attachments/assets/e75d3752-d9fa-46c9-bfb0-018b6d00d92e" />
 
+
+> [@SPECTERS-PUPPETS](https://github.com/SPECTERS-PUPPETS) - caleb244 fictionkin ! <br>
+> <br>
+> <img width="500" alt="image" src="https://github.com/user-attachments/assets/6b5e2a10-e960-4df2-a15a-aa9d695cfb53" />
+
+
+> [@SPECTERS-PUPPETS](https://github.com/SPECTERS-PUPPETS) - 1# vilicaleb fan . <br>
+> <br>
+> <img width="500" alt="image" src="https://github.com/user-attachments/assets/b6b1d087-bf30-440f-9da6-231b8c07c58f" />
+
+<br>
 </details>
 
 <br><br>
