@@ -378,6 +378,8 @@
 <div align="center"> <details>
 <summary>${{\color{#C04C21}\tiny{\textsf{⠀⠀🥮⠀⠀◞  ﹕}}}}$</summary> 
 <br>
+ 
+> <sub> no i do not kin caleb244 but whatever i guess lol ! <sub>
 
 > [@pt-hall-of-fans](https://github.com/pt-hall-of-fans) - biggest fan of caleb244 . <br>
 > <br>
@@ -392,6 +394,9 @@
 > [@SPECTERS-PUPPETS](https://github.com/SPECTERS-PUPPETS) - 1# vilicaleb fan . <br>
 > <br>
 > <img width="500" alt="image" src="https://github.com/user-attachments/assets/b6b1d087-bf30-440f-9da6-231b8c07c58f" />
+
+> <sub> i self nominate these three, dont throw tomatoes i beg bro. <sub> <br>
+> <sub> nominate me as anything that includes vilicus or caleb244. <sub> <br>
 
 <br>
 </details>
