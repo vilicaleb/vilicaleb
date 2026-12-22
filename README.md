@@ -186,7 +186,7 @@
 > patient/doc/sci/ aid/sick/IV <sub> <br>
 
 > <div align="center"> <details>
-> <summary> <sub>⠀⠀⠀⠀⠀⠀how does xenopronouns work?: <sub> </summary>
+> <summary> <sub>⠀how does xenopronouns work?: <sub> </summary>
 > <sub> subject: soul is going to the store. (instead of "he is going" or "they are going") <br>
 > object: i am going to walk with soul. (instead of "with him" or "with them") <br>
 > possessive adjective: that is souls jacket. (instead of "his jacket" or "their jacket") <br>
