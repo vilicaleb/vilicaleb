@@ -351,16 +351,6 @@
 
 <br><br>
 
-<div align="center"> <details>
-<summary>${{\color{#C04C21}\tiny{\textsf{⠀⠀𓏏𓏏⠀⠀ ཻུ۪♡⠀⠀⠀𓂃⠀nominations⠀⠀◞  ﹕}}}}$</summary> 
-<br>
-
-> [@pt-hall-of-fans](https://github.com/pt-hall-of-fans) - biggest fan of caleb244
-</details>
-
-
-<br><br>
-
 <!-- spotify -->
 <div align="center"> 
 <details>
@@ -382,5 +372,17 @@
 <br><br>
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/2c6623ca-43a3-4f92-af03-148a2449c931" />
+
+<br><br>
+
+<div align="center"> <details>
+<summary>${{\color{#C04C21}\tiny{\textsf{⠀⠀𓏏𓏏⠀⠀ ཻུ۪♡⠀⠀⠀𓂃⠀nominations⠀⠀◞  ﹕}}}}$</summary> 
+<br>
+
+> [@pt-hall-of-fans](https://github.com/pt-hall-of-fans) - biggest fan of caleb244 <br>
+> <br>
+> <img width="500" alt="image" src="https://github.com/user-attachments/assets/e75d3752-d9fa-46c9-bfb0-018b6d00d92e" />
+
+</details>
 
 <br><br>
