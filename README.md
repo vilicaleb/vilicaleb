@@ -143,7 +143,7 @@
 
 > <sub> satanist.
 
-> <sub>⠀⠀auzzie,⠀⠀caden,⠀⠀caleb,⠀⠀casper,⠀⠀jade,⠀⠀jaden,⠀⠀jude,⠀⠀kallie,⠀⠀kyle,⠀⠀leo,⠀⠀scott,⠀⠀<sub> <br>
+> <sub>⠀⠀auden,⠀⠀auzzie,⠀⠀caden,⠀⠀caleb,⠀⠀casper,⠀⠀jade,⠀⠀jaden,⠀⠀jude,⠀⠀kallie,⠀⠀kyle,⠀⠀leo,⠀⠀scott,⠀⠀<sub> <br>
 > <sub><sub> alphabetic </sub><sub> <br>
 
 > <sub> i identify as otherhearted; im a fictionhearted individual. <br>
