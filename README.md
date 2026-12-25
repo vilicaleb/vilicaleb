@@ -143,8 +143,8 @@
 
 > <sub> satanist.
 
-> <sub>⠀⠀jude,⠀⠀scott,⠀⠀caden,⠀⠀caleb,⠀⠀leo,⠀⠀auzzie,⠀⠀<sub> <br>
-> <sub><sub> order of likeness </sub><sub> <br>
+> <sub>⠀⠀auzzie,⠀⠀caden,⠀⠀caleb,⠀⠀casper,⠀⠀jade,⠀⠀jaden,⠀⠀jude,⠀⠀kallie,⠀⠀kyle,⠀⠀leo,⠀⠀scott,⠀⠀<sub> <br>
+> <sub><sub> alphabetic </sub><sub> <br>
 
 > <sub> i identify as otherhearted; im a fictionhearted individual. <br>
 > hearttypes: caleb244, ellernate <sub> <br>
