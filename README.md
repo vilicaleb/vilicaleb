@@ -52,7 +52,7 @@
 <br>
 
 > <p align="center">
-> ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwecau and begwi𓈒 ◌˚⠀⠀⿻ }}}}$ <br>
+> ${{\color{#C04C21}\Huge{\textsf{⠀⠀𓈒ֺֺּּׅ𓏽ཾᩧֺּׅ⑅⃝ aiwecare𓈒 ◌˚⠀⠀⿻ }}}}$ <br>
 
 <br>
 
